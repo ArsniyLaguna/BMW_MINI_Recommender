@@ -1,0 +1,19 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+# Local databases and generated ML resources
+*.sqlite3
+ml/data/processed/
+ml/artifacts/
+*.cbm
+*.joblib
