@@ -1,0 +1,418 @@
+{
+  "model_sets": {
+    "mini_catalog": {
+      "BMW:G20": {
+        "car_key": "BMW:G20",
+        "brand": "BMW",
+        "chassis": "G20",
+        "name": "Тест",
+        "year_from": 2021,
+        "year_to": 2021
+      }
+    },
+    "extended_demo": {
+      "BMW:G20": {
+        "car_key": "BMW:G20",
+        "brand": "BMW",
+        "chassis": "G20",
+        "name": "Тест",
+        "year_from": 2021,
+        "year_to": 2022
+      },
+      "MINI:F56": {
+        "car_key": "MINI:F56",
+        "brand": "MINI",
+        "chassis": "F56",
+        "name": "Тест MINI",
+        "year_from": 2021,
+        "year_to": 2022
+      }
+    }
+  },
+  "cars": {
+    "base_2021": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": null,
+      "head_unit": null,
+      "equipment": {},
+      "sa_codes": null
+    },
+    "base_2022": {
+      "car_key": "BMW:G20",
+      "year": 2022,
+      "region": null,
+      "head_unit": null,
+      "equipment": {},
+      "sa_codes": null
+    },
+    "unknown_body": {
+      "car_key": "BMW:TEST",
+      "year": 2021,
+      "region": null,
+      "head_unit": null,
+      "equipment": {},
+      "sa_codes": null
+    },
+    "amp_null": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": null,
+      "head_unit": null,
+      "equipment": {
+        "amp": null
+      },
+      "sa_codes": null
+    },
+    "amp_absent": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": null,
+      "head_unit": null,
+      "equipment": {
+        "amp": false
+      },
+      "sa_codes": null
+    },
+    "amp_present": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": null,
+      "head_unit": null,
+      "equipment": {
+        "amp": true
+      },
+      "sa_codes": null
+    },
+    "head_unit_known": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": null,
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": null
+    },
+    "conditions_met": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": [
+        "DEMO_SA_A",
+        "DEMO_SA_B"
+      ]
+    },
+    "region_mismatch": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_OTHER",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": [
+        "DEMO_SA_A",
+        "DEMO_SA_B"
+      ]
+    },
+    "head_unit_mismatch": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_OTHER",
+      "equipment": {},
+      "sa_codes": [
+        "DEMO_SA_A",
+        "DEMO_SA_B"
+      ]
+    },
+    "sa_unknown": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": null
+    },
+    "sa_known_empty": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": []
+    },
+    "sa_partial": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {},
+      "sa_codes": [
+        "DEMO_SA_A"
+      ]
+    },
+    "conditions_with_amp": {
+      "car_key": "BMW:G20",
+      "year": 2021,
+      "region": "DEMO_REGION_B",
+      "head_unit": "DEMO_HU_B",
+      "equipment": {
+        "amp": true
+      },
+      "sa_codes": [
+        "DEMO_SA_A",
+        "DEMO_SA_B"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "rule_key": "demo_01",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/01",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_02",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_audio",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [
+          "amp"
+        ],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/02",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_through_2021",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": 2020,
+      "year_to": 2021,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/through_2021",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_from_2022",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": 2022,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/from_2022",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_through_2023",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": 2023,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/through_2023",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_other_body",
+      "car_key": "MINI:F56",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "incompatible",
+      "source_url": "https://example.invalid/other_body",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_prohibition",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [
+          "amp"
+        ],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "incompatible",
+      "source_url": "https://example.invalid/prohibition",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_unverified",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/unverified",
+      "verification_status": "unverified"
+    },
+    {
+      "rule_key": "demo_source_conflict",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/source_conflict",
+      "verification_status": "conflict"
+    },
+    {
+      "rule_key": "demo_configured",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_light",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [
+          "DEMO_HU_A",
+          "DEMO_HU_B"
+        ],
+        "equipment_all": [],
+        "sa_codes_all": [
+          "DEMO_SA_A",
+          "DEMO_SA_B"
+        ],
+        "regions_any": [
+          "DEMO_REGION_A",
+          "DEMO_REGION_B"
+        ]
+      },
+      "outcome": "compatible",
+      "source_url": "https://example.invalid/configured",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_install_amp",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_audio",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [
+          "DEMO_HU_B"
+        ],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "retrofit_required",
+      "source_url": "https://example.invalid/install_amp",
+      "verification_status": "verified",
+      "retrofit_note": "Установить усилитель."
+    },
+    {
+      "rule_key": "demo_install_same",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_audio",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [
+          "DEMO_HU_B"
+        ],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "retrofit_required",
+      "source_url": "https://example.invalid/install_same",
+      "verification_status": "verified",
+      "retrofit_note": "Установить усилитель."
+    },
+    {
+      "rule_key": "demo_install_missing",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_audio",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [
+          "DEMO_HU_B"
+        ],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "retrofit_required",
+      "source_url": "https://example.invalid/install_missing",
+      "verification_status": "verified"
+    },
+    {
+      "rule_key": "demo_install_other",
+      "car_key": "BMW:G20",
+      "feature_key": "demo_audio",
+      "year_from": null,
+      "year_to": null,
+      "requirements": {
+        "head_units_any": [
+          "DEMO_HU_B"
+        ],
+        "equipment_all": [],
+        "sa_codes_all": [],
+        "regions_any": []
+      },
+      "outcome": "retrofit_required",
+      "source_url": "https://example.invalid/install_other",
+      "verification_status": "verified",
+      "retrofit_note": "Установить тестовый модуль."
+    }
+  ]
+}
