@@ -1,0 +1,18 @@
+# Core web
+Django==5.2.20
+psycopg[binary]==3.3.11
+django-environ==0.14.0
+
+# Testing
+pytest==9.2.0
+pytest-django==4.14.0
+
+# Machine learning (§4 ТЗ)
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+catboost==1.2.10
+joblib==1.6.0
+requests==2.34.2
+matplotlib==3.11.2
