@@ -1,0 +1,3171 @@
+{
+  "catalog_version": "bmw-a03-local-2026-12-24-v2",
+  "cars": {
+    "BMW:G20": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0285572EN_US/the-all-new-2019-bmw-3-series",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Модельные годы США. Нижняя граница — пресс-релиз BMW о седане седьмого поколения, верхняя — страница BMW USA о MY2026. Седан G20 без G21 и M3."
+    },
+    "BMW:G01": {
+      "source_url": "https://newsroom.bmwgroup.com/americas/en-ca/the-all-new-third-generation-2018-bmw-x3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Модельные годы Северной Америки. Привязан к третьему поколению X3, нижняя граница по BMW, верхняя по EPA и справочнику BimmerCode. X3 M F97 и X3 G45 вне записи."
+    },
+    "BMW:I01": {
+      "source_url": "https://bmwtechinfo.bmwgroup.com/sib_attachments/B000420%20Attachment%201%202021%20i3%20QC1%20reference%20checklist%2011_20.pdf#page=1",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Модельные годы США по BMW TechInfo и EPA. Общий период производства 2013–2022 зафиксирован BMW Group отдельно. Запись относится к хетчбэку I01."
+    },
+    "BMW:G26": {
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0327873EN/a-glimpse-of-the-first-ever-all-electric-bmw-i4-at-the-bmw-group-annual-conference?language=en",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "BMW обозначает кузов i4 как G26, актуальный каталог BimmerCode уточняет G26E. Охват модельных годов США подтверждают материалы BMW о старте продаж в 2022 и обновлении MY2026. В каждом правиле требуется подтверждение, что машина относится к i4."
+    },
+    "BMW:G30": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0264802EN_US/the-all-new-2017-bmw-5-series%3A-performance-redefined?language=en_US",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Седан G30. BimmerCode относит его к поколению 2017–2023. G31, G38 и F90 в эту строку не входят."
+    },
+    "BMW:G05": {
+      "source_url": "https://newsroom.bmwgroup.com/americas/the-all-new-2019-bmw-x5-sports-activity-vehicle/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Охват соответствует машинам до обновления 2023 календарного года. В CSV взяты североамериканские MY дорестайлинга."
+    },
+    "BMW:G06": {
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0297827EN/the-new-bmw-x6-a-leader-with-broad-shoulders",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "G06 до рестайлинга, MY Северной Америки. В 2019 состоялась премьера третьего поколения, в 2023 календарном году показано обновление."
+    },
+    "BMW:G07": {
+      "source_url": "https://newsroom.bmwgroup.com/americas/the-first-ever-2019-bmw-x7-sports-activity-vehicle/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Североамериканские MY дорестайлингового X7. BimmerCode выделяет отдельную страницу LCI."
+    },
+    "BMW:G29": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0284067EN_US/promise-delivered%3A-the-world-premiere-of-the-all-new-bmw-z4-in-pebble-beach?language=en_US",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Родстер G29, для которого исключены варианты складывания по сценарию, помеченному в BimmerCode как недоступный для кабриолетов."
+    },
+    "BMW:G32": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0271687EN_US/the-all-new-2018-bmw-6-series-gran-turismo?language=en_US",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Стартовый MY подтверждён BMW. верхняя граница — охват поколения по BimmerCode. Продажи по рынкам заканчивались в разные годы."
+    },
+    "BMW:G11": {
+      "source_url": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0290232EN_GB/the-new-bmw-7-series?language=en_GB",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "G11 с обычной колёсной базой. Диапазон поколения 2015–2022 взят из BimmerCode и приведён по календарному ориентиру европейского рынка."
+    },
+    "BMW:G42": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0337210EN_US/the-new-2022-bmw-2-series-coupe?language=en_US",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Купе G42. M2 G87 не входит."
+    },
+    "BMW:G08": {
+      "source_url": "https://www.press.bmwgroup.com/africa-dom-easteurope/article/detail/T0338848EN/the-new-bmw-ix3?forceSitePreference=DESKTOP",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Первое поколение iX3, охват 2021–2024 по датам европейских версий BMW/ADAC. Дополнительные рынки и последние поставки вне интервала проверить отдельно."
+    },
+    "BMW:I12": {
+      "source_url": "https://www.press.bmwgroup.com/latin-america-caribbean/article/detail/T0448499EN/anniversary%3A-20-years-of-series-production-at-bmw-group-plant-leipzig?language=en&showMedia=photo",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Охват купе. BMW Group приводит производственный период с 2013, а массовые поставки начались в 2014. I15 выделен отдельно."
+    },
+    "BMW:I15": {
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0278903EN/bmw-group-plant-leipzig-starts-series-production-of-bmw-i8-roadster",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Серийное производство Roadster началось в календарном 2018, завершилось в 2020."
+    },
+    "BMW:F40": {
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0296071EN/the-all-new-bmw-1-series-the-perfect-synthesis-of-agility-and-space/1000",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Европейский охват F40 между презентациями третьего поколения в 2019 и следующего в 2024. Границы совпадают со справочником BimmerCode."
+    },
+    "BMW:F44": {
+      "source_url": "https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST1918%20F44%20Complete%20Vehicle.pdf#page=6",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. F44 до смены поколения на F74. Диапазон совпадает со справочником BimmerCode."
+    },
+    "BMW:F48": {
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0238302EN/the-all-new-2016-bmw-x1-sports-activity-vehicle",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Календарная премьера в 2015, MY2016 подтверждён BMW. MY2022 подтверждён EPA."
+    },
+    "BMW:F39": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0275484EN_US/the-first-ever-2018-bmw-x2-powerful-and-agile",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Первое поколение X2. Стартовый MY подтверждён BMW. верхняя граница подтверждённого охвата взята из BimmerCode."
+    },
+    "BMW:G22": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0309161EN_US/the-new-2021-bmw-4-series-coupe",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Только купе G22, без G23, G26, G82 и G83."
+    },
+    "BMW:G60": {
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0411021EN/digital-dynamic-and-now-also-fully-electric%3A-the-bmw-5-series-enters-a-new-era?language=en",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Седан текущего поколения. покрытие электрического i5 сведено к коду G60E по BimmerCode."
+    },
+    "BMW:G70": {
+      "source_url": "https://newsroom.bmwgroup.com/americas/the-new-bmw-7-series/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Седан с ДВС. i7 выделен под обозначением G70E по BimmerCode."
+    },
+    "BMW:U11": {
+      "source_url": "https://newsroom.bmwgroup.com/americas/the-all-new-2023-bmw-x1/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Третье поколение X1."
+    },
+    "BMW:F30": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0123581EN_US/bmw-announces-prices-for-all-new-3-series-sedan?language=en_US",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Седан до G20. F31, F34, F35, F80 вне записи."
+    },
+    "BMW:G02": {
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0278479EN_US/the-all-new-2019-bmw-x4",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "MY Северной Америки. Второе поколение X4 без X4 M F98."
+    }
+  },
+  "features": {
+    "digital_speed": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "В каталоге описана индикация в бортовом компьютере. Сведения о требуемой приборной панели указаны в каждом правиле."
+    },
+    "mirror_fold_on_lock": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Отдельная настройка автоматического складывания при запирании и раскладывания при отпирании. Сценарий отдельно описан BimmerCode для i3."
+    },
+    "acoustic_lock_confirmation": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "В подборке описано звуковое подтверждение с управлением через iDrive. Для этой конфигурации BimmerCode указывает штатную сигнализацию и подходящие ECU."
+    },
+    "welcome_light_duration": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "На странице i3 описаны семь вариантов времени подсветки от 5 до 60 секунд."
+    },
+    "bluetooth_audio_streaming": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Добавляет воспроизведение аудио с подключённого устройства по Bluetooth."
+    },
+    "startup_screen_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "tire_pressure_temperature_display": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Добавляет отображение давления и температуры шин по показаниям датчиков."
+    },
+    "idrive_volume_popup": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "welcome_lights_darkness_only": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "ambient_light_color": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает цвет совместимой подсветки салона."
+    },
+    "idrive_cover_artwork": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет показывать обложку альбома рядом со сведениями о композиции."
+    },
+    "service_history_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет показывать существующие сведения об обслуживании в меню iDrive."
+    },
+    "startup_logo_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает оформление анимации запуска головного устройства."
+    },
+    "lock_after_driving_checkbox": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Добавляет переключатель автоматического запирания в меню автомобиля."
+    },
+    "g_meter_scale": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает верхнюю границу шкалы показателя перегрузки в iDrive."
+    },
+    "climate_ac_on_recirculation": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "idrive_ringtone": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "rear_camera_hitch_zoom": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет включить приближение зоны фаркопа на задней камере."
+    },
+    "digital_speed_refresh_rate": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает частоту обновления числа на цифровом указателе скорости."
+    },
+    "startup_logo_cluster": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает заставку при включении приборной панели."
+    },
+    "mirror_tilt_in_reverse": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Опускает правое зеркало при выборе передачи заднего хода."
+    },
+    "seat_climate_memory": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает сохранение настроек обогрева или вентиляции сидений."
+    },
+    "sport_displays_color": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Меняет оформление спортивных индикаторов на экране iDrive."
+    },
+    "sport_displays_values": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает набор величин, отображаемых спортивными индикаторами."
+    },
+    "sport_displays_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Показывает доступные показатели мощности и крутящего момента в мультимедиа."
+    },
+    "acoustic_lock_confirmation_duration": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Регулирует длительность звука при запирании или отпирании."
+    },
+    "climate_ac_auto": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "climate_ac_memory": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "idrive_startup_volume_limit": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "climate_auto_to_manual_settings": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "auto_relock_delay": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает время повторного запирания после отпирания без открытия дверей."
+    },
+    "mirror_tilt_in_reverse_amount": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает угол опускания правого зеркала при включении заднего хода."
+    },
+    "am_radio": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет включить функцию приёма радиостанций диапазона AM."
+    },
+    "welcome_lights_brightness": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает яркость совместимой штатной приветственной подсветки."
+    },
+    "ambient_light_brightness_independent": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Разделяет регулировку яркости интерьерной подсветки и подсветки приборов."
+    },
+    "steering_wheel_heating_memory": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Восстанавливает использованное состояние подогрева руля при запуске."
+    },
+    "tire_status_cluster_widget": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Показывает давление и температуру шин на приборной панели."
+    },
+    "auto_steering_wheel_heating": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет включать подогрев руля при установленном пороге наружной температуры."
+    },
+    "carplay_fullscreen": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Расширяет интерфейс уже активированного CarPlay на весь дисплей."
+    },
+    "comfort_entry_seat": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Отодвигает совместимое сиденье при отпирании и возвращает его при включении зажигания."
+    },
+    "trip_average_reset_interval": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает сброс средней скорости и среднего расхода в бортовом компьютере."
+    },
+    "hud_music_lists": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Показывает списки музыкальных композиций на штатном проекционном дисплее."
+    },
+    "climate_recirculation_memory": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "climate_auto_recirculation": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "climate_display_color": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "tailgate_open_after_unlock": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Разрешает открыть багажник с пульта только после отпирания автомобиля."
+    },
+    "welcome_lights_activation": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "trip_computer_blank_item": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "fuel_consumption_scale_max": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "mirror_unfold_on_comfort_open": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Раскладывает наружные зеркала при комфортном открытии."
+    },
+    "trip_computer_date": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Добавляет отображение даты в меню бортового компьютера."
+    },
+    "active_sound_design_off": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Позволяет приглушить электронную имитацию звука двигателя через штатную аудиосистему."
+    },
+    "mirror_fold_on_comfort_close": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "При комфортном закрытии зеркала складываются при наличии электропривода. Закрытие с пульта в этом сценарии требует удержания кнопки."
+    }
+  },
+  "rules": {
+    "bmw_g20_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Бортовой компьютер в приборной панели KOMBI_CT_RD1. Индикация выбирается кнопкой бортового компьютера. Блок подтверждается диагностикой. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_g20_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Комфортное закрытие требует BDC_BODY3, зеркал с электроскладыванием и поддерживаемого адаптера BimmerCode. Закрытие с пульта использует удержание кнопки. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_g20_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Сигнал задаётся в FZD__35, переключатель iDrive доступен для HU_NBT_EVO или HU_MGU при наличии сигнализации. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_g01_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Бортовой компьютер в приборной панели DKOMBI2. Индикация выбирается кнопкой бортового компьютера. Зависимость цифрового показания на отдельных G01 от ПО подтверждает бюллетень BMW SIB 62 07 19. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_g01_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Комфортное закрытие требует BDC_BODY2, зеркал с электроскладыванием и поддерживаемого адаптера BimmerCode. Закрытие с пульта использует удержание кнопки. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_g01_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Сигнал задаётся в FZD__35, переключатель iDrive доступен для HU_NBT_EVO или HU_MGU при наличии сигнализации. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО."
+    },
+    "bmw_i01_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Электроскладывание и BDC_BODY. Запирание с пульта в сценарии комфортного закрытия требует удержать кнопку."
+    },
+    "bmw_i01_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Сигнал задаётся в FZD__08, переключатель iDrive доступен для HU_NBT или HU_NBT_EVO при наличии сигнализации."
+    },
+    "bmw_i01_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Длительность приветственного света задаётся в BDC_BODY. Подсветка срабатывает при включённой функции и подходящем положении переключателя света."
+    },
+    "bmw_g26_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Для i4 с BDC_BODY3, электроскладыванием зеркал и поддерживаемым адаптером. Правило относится к сценарию комфортного закрытия."
+    },
+    "bmw_g26_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T09:31:29Z",
+      "verification_status": "verified",
+      "note": "Для i4 с FZD__35, штатной сигнализацией и HU_MGU. Переключатель выводится в меню iDrive."
+    },
+    "bmw_g20_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth."
+    },
+    "bmw_g20_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g20_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g20_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g20_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g20_ambient_light_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Меняется цвет зоны или отдельного цвета из штатной палитры. Доступные зоны зависят от блока и ПО. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g20_idrive_cover_artwork_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Позволяет показывать обложку альбома рядом со сведениями о композиции."
+    },
+    "bmw_g20_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Позволяет показывать существующие сведения об обслуживании в меню iDrive."
+    },
+    "bmw_g20_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_g20_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет переключатель автоматического запирания в меню автомобиля."
+    },
+    "bmw_g20_g_meter_scale_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Настраивает верхнюю границу шкалы показателя перегрузки в iDrive."
+    },
+    "bmw_g20_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g20_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g20_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Приближение зоны фаркопа относится к изображению штатной задней камеры; требуется фактически установленное оборудование."
+    },
+    "bmw_g20_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g20_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g20_fuel_consumption_scale_max_02": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g20_digital_speed_refresh_rate_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает частоту обновления числа на цифровом указателе скорости."
+    },
+    "bmw_g20_startup_logo_cluster_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает заставку при включении приборной панели."
+    },
+    "bmw_g20_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g20_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g20_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_g20_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_g20_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Меняет оформление спортивных индикаторов на экране iDrive."
+    },
+    "bmw_g20_sport_displays_values_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Набор реально доступных показаний зависит от автомобиля. Наличие спортивных индикаторов обязательно."
+    },
+    "bmw_g20_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g20_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Числовые индикаторы работают, если блок двигателя передаёт нужные значения в головное устройство."
+    },
+    "bmw_g20_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g01_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_g01_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_g01_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g01_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g01_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g01_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g01_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g01_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g01_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g01_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g01_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g01_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g01_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g01_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g01_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g01_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_i01_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_i01_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_i01_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_i01_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_i01_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "bmw_i01_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth."
+    },
+    "bmw_i01_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_i01_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_i01_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_i01_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_i01_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает время повторного запирания после отпирания без открытия дверей."
+    },
+    "bmw_i01_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i01_am_radio_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Позволяет включить функцию приёма радиостанций диапазона AM."
+    },
+    "bmw_i01_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Нужен выбор команды открытия багажника для кнопки пульта в iDrive."
+    },
+    "bmw_i01_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_i01_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_i01_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для этой настройки BimmerCode перечисляет только галогенные или ксеноновые фары."
+    },
+    "bmw_i01_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Разделяет регулировку яркости интерьерной подсветки и подсветки приборов."
+    },
+    "bmw_i01_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Позволяет показывать существующие сведения об обслуживании в меню iDrive."
+    },
+    "bmw_i01_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_i01_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i01_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__08. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g26_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет всплывающий индикатор при изменении громкости. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Настраивает время повторного запирания после отпирания без открытия дверей. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g26_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Нужен выбор команды открытия багажника для кнопки пульта в iDrive. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_ambient_light_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Меняется цвет зоны или отдельного цвета из штатной палитры. Доступные зоны зависят от блока и ПО. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_idrive_cover_artwork_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Позволяет показывать обложку альбома рядом со сведениями о композиции. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет переключатель автоматического запирания в меню автомобиля. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Восстанавливает использованное состояние подогрева руля при запуске. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g26_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_tire_status_cluster_widget_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Датчики должны передавать давление и температуру. Вывод предназначен для приборной панели. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g26_auto_steering_wheel_heating_01": {
+      "source_url": "https://bimmercode.app/vehicles/i4/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3, головное устройство HU_MGU. Требуются фактический подогрев и обе части настройки из BimmerCode; одна в BDC, вторая в головном устройстве. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Нужен подтверждённый BMW i4, так как G26 встречается и у обычного Gran Coupé."
+    },
+    "bmw_g30_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_mirror_fold_on_lock_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g30_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g30_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g30_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g30_mirror_tilt_in_reverse_amount_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g30_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Нужен выбор команды открытия багажника для кнопки пульта в iDrive. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_tailgate_open_after_unlock_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Нужен выбор команды открытия багажника для кнопки пульта в iDrive. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_welcome_lights_darkness_only_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g30_ambient_light_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Меняется цвет зоны или отдельного цвета из штатной палитры. Доступные зоны зависят от блока и ПО. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_idrive_cover_artwork_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Позволяет показывать обложку альбома рядом со сведениями о композиции."
+    },
+    "bmw_g30_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Позволяет показывать существующие сведения об обслуживании в меню iDrive."
+    },
+    "bmw_g30_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_g30_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет переключатель автоматического запирания в меню автомобиля."
+    },
+    "bmw_g30_g_meter_scale_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Настраивает верхнюю границу шкалы показателя перегрузки в iDrive."
+    },
+    "bmw_g30_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Восстанавливает использованное состояние подогрева руля при запуске. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_steering_wheel_heating_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Восстанавливает использованное состояние подогрева руля при запуске. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g30_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g30_mirror_tilt_in_reverse_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g30_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_g30_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_g30_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Меняет оформление спортивных индикаторов на экране iDrive."
+    },
+    "bmw_g30_sport_displays_values_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Набор реально доступных показаний зависит от автомобиля. Наличие спортивных индикаторов обязательно."
+    },
+    "bmw_g30_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g30_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Числовые индикаторы работают, если блок двигателя передаёт нужные значения в головное устройство."
+    },
+    "bmw_g30_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Только при уже активном CarPlay и версиях ПО NBTevo_X или NBTevo_Y."
+    },
+    "bmw_g30_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g05_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет всплывающий индикатор при изменении громкости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_digital_speed_refresh_rate_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает частоту обновления числа на цифровом указателе скорости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_tire_status_cluster_widget_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Датчики должны передавать давление и температуру. Вывод предназначен для приборной панели. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g05_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g05/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет всплывающий индикатор при изменении громкости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g06_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Позволяет ограничить срабатывание приветственной подсветки тёмным временем. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_digital_speed_refresh_rate_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает частоту обновления числа на цифровом указателе скорости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_tire_status_cluster_widget_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Датчики должны передавать давление и температуру. Вывод предназначен для приборной панели. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g06_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g06/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет всплывающий индикатор при изменении громкости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Настраивает время повторного запирания после отпирания без открытия дверей. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g07_idrive_cover_artwork_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Позволяет показывать обложку альбома рядом со сведениями о композиции. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет переключатель автоматического запирания в меню автомобиля. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_g_meter_scale_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Настраивает верхнюю границу шкалы показателя перегрузки в iDrive. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_digital_speed_refresh_rate_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает частоту обновления числа на цифровом указателе скорости. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Правило относится к дорестайлинговому кузову в заявленном диапазоне. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g07_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_sport_displays_values_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Набор реально доступных показаний зависит от автомобиля. Наличие спортивных индикаторов обязательно. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_tire_status_cluster_widget_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Датчики должны передавать давление и температуру. Вывод предназначен для приборной панели. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g07_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g07/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD. Правило относится к дорестайлинговому кузову в заявленном диапазоне."
+    },
+    "bmw_g29_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g29_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g29_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g29_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g29_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g29_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g29_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g29_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_g29_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g29_digital_speed_refresh_rate_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает частоту обновления числа на цифровом указателе скорости."
+    },
+    "bmw_g29_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g29_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g29/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g32_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g32_mirror_fold_on_lock_02": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g32_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_g32_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_g32_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_g32_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g32_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g32_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g32_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g32_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g32_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g32_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g32_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g32_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g32_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g32_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g32_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g32/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g11_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g11_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_g11_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Документированный блок FZD__35, головное устройство HU_MGU или HU_NBT_EVO. Для переключателя iDrive нужны штатная сигнализация, головное устройство и отдельный блок FZD, указанный на этой же странице. Нужен точный источник для связки управления FZD и переключателя на этом кузове."
+    },
+    "bmw_g11_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_g11_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_g11_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g11_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g11_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g11_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g11_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g11_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g11_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g11_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g11_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g11_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g11_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g11_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g11_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g42_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g42_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_g42_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Документированный блок FZD__35, головное устройство HU_MGU или HU_NBT_EVO. Для переключателя iDrive нужны штатная сигнализация, головное устройство и отдельный блок FZD, указанный на этой же странице. Нужен точный источник для связки управления FZD и переключателя на этом кузове."
+    },
+    "bmw_g42_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g42_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g42_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g42_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g42_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g42_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g42_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g42_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g42_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g42_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g42_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g42_fuel_consumption_scale_max_02": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g42_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g42_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g42/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g08_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Показание выбирается в цикле экранов бортового компьютера. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет настроить включение кондиционера вместе с режимом AUTO. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включить автоматическое управление рециркуляцией воздуха. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Требуется подтверждённый iX3 первого поколения. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g08_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Нужен выбор команды открытия багажника для кнопки пульта в iDrive. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_ambient_light_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Меняется цвет зоны или отдельного цвета из штатной палитры. Доступные зоны зависят от блока и ПО. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_idrive_cover_artwork_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Позволяет показывать обложку альбома рядом со сведениями о композиции. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Позволяет показывать существующие сведения об обслуживании в меню iDrive. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_g_meter_scale_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Настраивает верхнюю границу шкалы показателя перегрузки в iDrive. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включать кондиционер вместе с режимом рециркуляции. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Позволяет добавить пустой пункт в цикл экранов бортового компьютера. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. BimmerCode требует один из поддерживаемых адаптеров для этого блока. Требуется подтверждённый iX3 первого поколения. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_g08_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_S15. Требуется установленный обогрев или вентиляция выбранного сиденья. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_tire_status_cluster_widget_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU. Датчики должны передавать давление и температуру. Вывод предназначен для приборной панели. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_g08_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g08/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD. Требуется подтверждённый iX3 первого поколения."
+    },
+    "bmw_i12_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации."
+    },
+    "bmw_i12_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_i12_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_i12_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_i12_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_i12_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "bmw_i12_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_i12_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_i12_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_i12_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_i12_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i12_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_i12_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_i12_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Разделяет регулировку яркости интерьерной подсветки и подсветки приборов."
+    },
+    "bmw_i12_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_i12_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Восстанавливает использованное состояние подогрева руля при запуске."
+    },
+    "bmw_i12_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_i12_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_i12_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i12_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_i12_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_i12_comfort_entry_seat_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_i12_comfort_entry_seat_02": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_i12_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Настраивает сброс средней скорости и среднего расхода в бортовом компьютере."
+    },
+    "bmw_i12_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Показывает списки музыкальных композиций на штатном проекционном дисплее."
+    },
+    "bmw_i12_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__08. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_i15_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_i15_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_i15_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_i15_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_i15_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "bmw_i15_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_i15_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_i15_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_i15_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_i15_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Угол применяется только при работающей функции наклона зеркала. Требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i15_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_i15_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_i15_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Разделяет регулировку яркости интерьерной подсветки и подсветки приборов."
+    },
+    "bmw_i15_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_i15_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Восстанавливает использованное состояние подогрева руля при запуске."
+    },
+    "bmw_i15_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_i15_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_i15_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_i15_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_i15_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_i15_comfort_entry_seat_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_i15_comfort_entry_seat_02": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_i15_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Настраивает сброс средней скорости и среднего расхода в бортовом компьютере."
+    },
+    "bmw_i15_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI FPK_I12. Показывает списки музыкальных композиций на штатном проекционном дисплее."
+    },
+    "bmw_i15_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__08. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_f40_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_f40_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f40_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f40_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_f40_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth."
+    },
+    "bmw_f40_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_f40_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_f40_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_f40_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_f40_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_f40_ambient_light_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Меняется цвет зоны или отдельного цвета из штатной палитры. Доступные зоны зависят от блока и ПО. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_f40_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_f40_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_f40_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f40_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f40_fuel_consumption_scale_max_02": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f40_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_f40_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f40/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_f44_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_f44_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f44_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Документированный блок FZD__35, головное устройство HU_MGU или HU_NBT_EVO. Для переключателя iDrive нужны штатная сигнализация, головное устройство и отдельный блок FZD, указанный на этой же странице. Нужен точный источник для связки управления FZD и переключателя на этом кузове."
+    },
+    "bmw_f44_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f44_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_f44_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_f44_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_f44_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_f44_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_f44_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_f44_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_f44_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f44_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f44_fuel_consumption_scale_max_02": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f44_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_f44_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_f44_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f44/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_f48_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f48_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_f48_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_f48_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f48_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth."
+    },
+    "bmw_f48_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_f48_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_f48_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_f48_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Нужен выбор команды открытия багажника для кнопки пульта в iDrive."
+    },
+    "bmw_f48_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_f48_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_f48_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для этой настройки BimmerCode перечисляет только галогенные или ксеноновые фары."
+    },
+    "bmw_f48_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Разделяет регулировку яркости интерьерной подсветки и подсветки приборов."
+    },
+    "bmw_f48_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Позволяет показывать существующие сведения об обслуживании в меню iDrive."
+    },
+    "bmw_f48_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT. Анимация может воспроизводиться только при отдельных сценариях запуска головного устройства."
+    },
+    "bmw_f48_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Добавляет переключатель автоматического запирания в меню автомобиля."
+    },
+    "bmw_f48_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Восстанавливает использованное состояние подогрева руля при запуске."
+    },
+    "bmw_f48_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_f48_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f48_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Для штатного сценария выбирают сторону водительского зеркала на переключателе; требуется электроскладывание. Условие ограничено левым рулём, поскольку в источнике названо правое зеркало."
+    },
+    "bmw_f48_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Раскладывает наружные зеркала при комфортном открытии."
+    },
+    "bmw_f48_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_f48_seat_climate_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Требуется установленный обогрев или вентиляция выбранного сиденья."
+    },
+    "bmw_f48_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Меняет оформление спортивных индикаторов на экране iDrive."
+    },
+    "bmw_f48_comfort_entry_seat_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CBFS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_f48_comfort_entry_seat_02": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок CFAS_PLX_1. Для движения сиденья при посадке нужен электропривод с памятью. Блок должен соответствовать настраиваемому сиденью."
+    },
+    "bmw_f48_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Настраивает сброс средней скорости и среднего расхода в бортовом компьютере."
+    },
+    "bmw_f48_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Добавляет отображение даты в меню бортового компьютера."
+    },
+    "bmw_f48_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Числовые индикаторы работают, если блок двигателя передаёт нужные значения в головное устройство."
+    },
+    "bmw_f48_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__08. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_f39_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации."
+    },
+    "bmw_f39_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f39_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_f39_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_f39_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f39_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_f39_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "bmw_f39_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_f39_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_f39_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_f39_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_f39_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_f39_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_f39_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f39_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f39_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_I01_F56. Добавляет отображение даты в меню бортового компьютера."
+    },
+    "bmw_f39_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__08. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g22_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g22_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_g22_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Документированный блок FZD__35, головное устройство HU_MGU или HU_NBT_EVO. Для переключателя iDrive нужны штатная сигнализация, головное устройство и отдельный блок FZD, указанный на этой же странице. Нужен точный источник для связки управления FZD и переключателя на этом кузове."
+    },
+    "bmw_g22_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g22_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g22_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g22_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g22_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g22_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g22_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO2. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g22_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g22_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g22_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g22_fuel_consumption_scale_max_02": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI4. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_g22_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY3. Раскладывает наружные зеркала при комфортном открытии. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g22_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g22_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g22/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_g60_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g60/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g70_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g70/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_u11_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/u11/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_f30_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FEM_01. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации."
+    },
+    "bmw_f30_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI L7_BASIS. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f30_digital_speed_02": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_f30_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA01. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_f30_climate_ac_auto_02": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_f30_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA01. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_f30_climate_ac_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_f30_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA01. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f30_climate_recirculation_memory_02": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_f30_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_f30_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_VA02. Настраивает переключение цвета дисплея климата между белым и оранжевым."
+    },
+    "bmw_f30_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_CIC или HU_NBT или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_f30_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_f30_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_f30_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FEM_01. Настраивает, при каких положениях выключателя срабатывает приветственная подсветка."
+    },
+    "bmw_f30_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FEM_01. Позволяет ограничить срабатывание приветственной подсветки тёмным временем."
+    },
+    "bmw_f30_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI L7_BASIS. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f30_trip_computer_blank_item_02": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_f30_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI_CT_RD1. Настраивает верхнюю границу шкалы показания расхода топлива."
+    },
+    "bmw_f30_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок KOMBI L7_BASIS. Добавляет отображение даты в меню бортового компьютера."
+    },
+    "bmw_g02_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок BDC_BODY2. Электроскладывание при комфортном закрытии. Поведение при коротком нажатии зависит от другой настройки или комплектации. BimmerCode требует один из поддерживаемых адаптеров для этого блока."
+    },
+    "bmw_g02_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Показание выбирается в цикле экранов бортового компьютера."
+    },
+    "bmw_g02_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Документированный блок FZD__35, головное устройство HU_MGU или HU_NBT_EVO. Для переключателя iDrive нужны штатная сигнализация, головное устройство и отдельный блок FZD, указанный на этой же странице. Нужен точный источник для связки управления FZD и переключателя на этом кузове."
+    },
+    "bmw_g02_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет настроить включение кондиционера вместе с режимом AUTO."
+    },
+    "bmw_g02_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последнее состояние кондиционера при запуске."
+    },
+    "bmw_g02_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Восстанавливает последний режим циркуляции воздуха при запуске."
+    },
+    "bmw_g02_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включить автоматическое управление рециркуляцией воздуха."
+    },
+    "bmw_g02_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа."
+    },
+    "bmw_g02_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Даёт выбрать тип первого экрана при включении головного устройства."
+    },
+    "bmw_g02_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Нужны датчики с передачей температуры и давления. Настраивается отображение в iDrive."
+    },
+    "bmw_g02_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_MGU или HU_NBT_EVO. Добавляет всплывающий индикатор при изменении громкости."
+    },
+    "bmw_g02_climate_auto_to_manual_settings_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Применяет настройки AUTO при переходе к ручному режиму."
+    },
+    "bmw_g02_climate_ac_on_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок IHKA_PRO1. Позволяет включать кондиционер вместе с режимом рециркуляции."
+    },
+    "bmw_g02_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive."
+    },
+    "bmw_g02_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок DKOMBI2. Позволяет добавить пустой пункт в цикл экранов бортового компьютера."
+    },
+    "bmw_g02_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок RAM. Отключение имитации звука двигателя в штатной аудиосистеме. Требуется установленная с завода Active Sound Design."
+    },
+    "bmw_g02_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/g02/",
+      "verified_at": "2026-12-24T10:20:04Z",
+      "verification_status": "verified",
+      "note": "Документированный блок FZD__35. Требуются штатная сигнализация и действующее звуковое подтверждение. Значения времени задаёт блок FZD."
+    },
+    "bmw_i01_mirror_fold_on_lock_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/i3/",
+      "verified_at": "2026-12-24T10:21:28Z",
+      "verification_status": "verified",
+      "note": "Блок BDC_BODY и электропривод складывания. BimmerCode отдельно описывает складывание при запирании с пульта или Comfort Access и раскладывание при отпирании. Опция относится к кузову с жёсткой крышей."
+    },
+    "bmw_f30_mirror_fold_on_lock_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f30/",
+      "verified_at": "2026-12-24T10:21:28Z",
+      "verification_status": "verified",
+      "note": "Блок FEM_01 и электропривод складывания. BimmerCode отдельно описывает складывание при запирании с пульта или Comfort Access и раскладывание при отпирании. Опция относится к кузову с жёсткой крышей."
+    },
+    "bmw_f48_mirror_fold_on_lock_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f48/",
+      "verified_at": "2026-12-24T10:21:28Z",
+      "verification_status": "verified",
+      "note": "Блок BDC_BODY и электропривод складывания. BimmerCode отдельно описывает складывание при запирании с пульта или Comfort Access и раскладывание при отпирании. Опция относится к кузову с жёсткой крышей."
+    },
+    "bmw_f39_mirror_fold_on_lock_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f39/",
+      "verified_at": "2026-12-24T10:21:28Z",
+      "verification_status": "verified",
+      "note": "Блок BDC_BODY и электропривод складывания. BimmerCode отдельно описывает складывание при запирании с пульта или Comfort Access и раскладывание при отпирании. Опция относится к кузову с жёсткой крышей."
+    },
+    "bmw_i12_mirror_fold_on_lock_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/i8/",
+      "verified_at": "2026-12-24T10:21:28Z",
+      "verification_status": "verified",
+      "note": "Блок BDC_BODY и электропривод складывания. BimmerCode отдельно описывает складывание при запирании с пульта или Comfort Access и раскладывание при отпирании. Опция относится к кузову с жёсткой крышей."
+    }
+  }
+}
