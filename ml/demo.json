@@ -1,0 +1,143 @@
+{
+  "car": {
+    "car_key": "BMW:G20",
+    "year": 2021,
+    "head_unit": "HU_MGU",
+    "equipment": {
+      "acoustic_lock_confirmation_enabled": true,
+      "alarm_system": false,
+      "ambient_lighting": true,
+      "comfort_open_active": true,
+      "ecu_bdc_body3": true,
+      "ecu_dkombi4": true,
+      "ecu_fzd_35": true,
+      "ecu_ihka_pro2": true,
+      "ecu_kombi_ct_rd1": true,
+      "ecu_ram": true,
+      "factory_active_sound_design": true,
+      "g_meter_idrive": true,
+      "power_folding_mirrors": true,
+      "sport_display_engine_data": true,
+      "sport_displays_active": true,
+      "tpms_temperature_sensors": true,
+      "welcome_lights": true
+    }
+  },
+  "preferences": {
+    "comfort": 0.223,
+    "multimedia": 0.869,
+    "lighting": 0.362,
+    "instruments": 0.114,
+    "driver_assistance": 0.317,
+    "climate": 0.064,
+    "exterior": 0.659
+  },
+  "candidates": [
+    {
+      "feature_key": "active_sound_design_off",
+      "category_key": "multimedia",
+      "name": "Отключение имитации звука двигателя в салоне",
+      "description": "Позволяет отключить электронную имитацию звука двигателя через штатную аудиосистему.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "fuel_consumption_scale_max",
+      "category_key": "instruments",
+      "name": "Шкала расхода топлива",
+      "description": "Настраивает верхнюю границу шкалы показания расхода топлива.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "g_meter_scale",
+      "category_key": "instruments",
+      "name": "Шкала индикатора ускорения",
+      "description": "Настраивает верхнюю границу шкалы показателя перегрузки в iDrive.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "mirror_unfold_on_comfort_open",
+      "category_key": "comfort",
+      "name": "Раскладывание зеркал при отпирании",
+      "description": "Раскладывает наружные зеркала при комфортном открытии.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "sport_displays_values",
+      "category_key": "instruments",
+      "name": "Набор спортивных показаний iDrive",
+      "description": "Настраивает набор величин, отображаемых спортивными индикаторами.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "startup_logo_cluster",
+      "category_key": "instruments",
+      "name": "Загрузочный логотип приборной панели",
+      "description": "Настраивает заставку при включении приборной панели.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "startup_logo_idrive",
+      "category_key": "multimedia",
+      "name": "Загрузочная анимация iDrive",
+      "description": "Настраивает оформление анимации запуска головного устройства.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "tire_pressure_temperature_display",
+      "category_key": "instruments",
+      "name": "Давление и температура шин",
+      "description": "Добавляет температуру шин к штатным показаниям давления при наличии данных датчиков.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "medium",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    },
+    {
+      "feature_key": "trip_computer_blank_item",
+      "category_key": "instruments",
+      "name": "Пустой экран бортового компьютера",
+      "description": "Позволяет добавить пустой пункт в цикл экранов бортового компьютера.",
+      "implementation_type": "coding",
+      "price_min": null,
+      "price_max": null,
+      "complexity": "low",
+      "source_url": "https://bimmercode.app/vehicles/g20/"
+    }
+  ],
+  "history": {
+    "idrive_volume_popup": 0.6,
+    "idrive_cover_artwork": 0.6,
+    "welcome_lights_darkness_only": 0.0,
+    "climate_ac_on_recirculation": 0.2,
+    "ambient_light_color": 0.2
+  }
+}
