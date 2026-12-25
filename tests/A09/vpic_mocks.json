@@ -1,0 +1,206 @@
+{
+  "bmw_ok": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "2022",
+          "EngineModel": "MOCK-BMW",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "2.1",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport",
+          "PlantCountry": "GERMANY"
+        }
+      ]
+    }
+  },
+  "mini_ok": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "MINI",
+          "Model": "Mock Hatch",
+          "ModelYear": "2024",
+          "EngineModel": "MOCK-MINI",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "1.6",
+          "BodyClass": "Hatchback/Liftback/Notchback",
+          "Trim": "Mock Edition"
+        }
+      ]
+    }
+  },
+  "missing_model_year": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "",
+          "EngineModel": "",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport"
+        }
+      ]
+    }
+  },
+  "provider_warning": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "1",
+          "ErrorText": "1 - Check digit does not calculate properly (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "2022",
+          "EngineModel": "MOCK-BMW",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "2.1",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport",
+          "PlantCountry": "GERMANY"
+        }
+      ]
+    }
+  },
+  "other_brand": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "FORD",
+          "Model": "Mock Wagon",
+          "ModelYear": "2020"
+        }
+      ]
+    }
+  },
+  "provider_error_without_data": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "7",
+          "ErrorText": "7 - No manufacturer data for the synthetic value",
+          "Make": "",
+          "Model": "",
+          "ModelYear": ""
+        }
+      ]
+    }
+  },
+  "timeout": {
+    "kind": "timeout"
+  },
+  "connection_error": {
+    "kind": "connection_error"
+  },
+  "http_503_with_otherwise_valid_body": {
+    "kind": "http",
+    "status_code": 503,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "2022",
+          "EngineModel": "MOCK-BMW",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "2.1",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport",
+          "PlantCountry": "GERMANY"
+        }
+      ]
+    }
+  },
+  "http_429": {
+    "kind": "http",
+    "status_code": 429,
+    "body": {}
+  },
+  "invalid_json": {
+    "kind": "http",
+    "status_code": 200,
+    "body_text": "{invalid JSON"
+  },
+  "missing_results": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {}
+  },
+  "empty_results": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": []
+    }
+  },
+  "first_result_not_object": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        null,
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "2022",
+          "EngineModel": "MOCK-BMW",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "2.1",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport",
+          "PlantCountry": "GERMANY"
+        }
+      ]
+    }
+  },
+  "bmw_ok_with_year": {
+    "kind": "http",
+    "status_code": 200,
+    "body": {
+      "Results": [
+        {
+          "ErrorCode": "0",
+          "ErrorText": "0 - VIN decoded clean (synthetic mock)",
+          "Make": "BMW",
+          "Model": "Mock Sedan",
+          "ModelYear": "2023",
+          "EngineModel": "MOCK-BMW",
+          "FuelTypePrimary": "Gasoline",
+          "DisplacementL": "2.1",
+          "BodyClass": "Sedan/Saloon",
+          "Trim": "Mock Sport",
+          "PlantCountry": "GERMANY"
+        }
+      ]
+    }
+  }
+}
