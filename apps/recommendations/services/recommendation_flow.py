@@ -4,6 +4,7 @@ from collections import defaultdict
 from typing import NamedTuple
 
 from .candidates import CandidateSelection, select_candidates
+from .history import build_car_history
 from .ranking import RankingResult, rank_recommendations
 
 
@@ -27,6 +28,8 @@ def calculate_recommendations(
     budget_only=False,
     installed_feature_keys=frozenset(),
     history=None,
+    events=None,
+    cutoff=None,
     limit=10,
 ):
     """Вернуть расчёт перед сохранением. ORM задаёт owner_id и DTO, включая feature_id."""
@@ -37,6 +40,13 @@ def calculate_recommendations(
         for value in preferences.values()
     ):
         raise ValueError("Заполните все категории анкеты.")
+
+    if events is not None:
+        if cutoff is None or type(car.get("car_id")) is not int:
+            raise ValueError("Для расчёта истории нужны ID машины и время расчёта.")
+        car_history = build_car_history(events, car_id=car["car_id"], cutoff=cutoff)
+        installed_feature_keys = installed_feature_keys | car_history.installed_feature_keys
+        history = car_history.scores
 
     rules_by_feature = defaultdict(list)
     for rule in rules:
@@ -57,7 +67,7 @@ def calculate_recommendations(
     keys = {feature["feature_key"] for feature in current_features}
     request = {
         "user_key": None,
-        "car": car,
+        "car": {key: value for key, value in car.items() if key != "car_id"},
         "preferences": preferences,
         "budget_rub": budget_rub,
         "retrofit_allowed": retrofit_allowed,
