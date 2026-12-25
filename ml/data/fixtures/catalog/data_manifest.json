@@ -1,0 +1,26 @@
+{
+  "catalog_version": "a05-adf1c8f2dd07d71325d9f3e4f0aaa0794d4947e740585299600d87674b485e75",
+  "files": {
+    "car_models.csv": {
+      "rows": 2,
+      "sha256": "a88fe77ee8aaabe5e0d78673f2ca64cef79a3c7b4b1bb3d45a51fb72ed2c1f26"
+    },
+    "categories.csv": {
+      "rows": 7,
+      "sha256": "681fcdf2dd38ef91592d4dc853d89dd94c0141631ec2dc1e6a2edfb624c80bcd"
+    },
+    "compatibility.csv": {
+      "rows": 6,
+      "sha256": "1fb84808dfb627777bb1b8738fcd17a500e8ada53a7917afa47a57f4f8206979"
+    },
+    "features.csv": {
+      "rows": 3,
+      "sha256": "160533c5d6cf666c93c450816a854bd8d1d7a38b262984000f8b30225bba154c"
+    }
+  },
+  "gaps": [
+    "Подмножество выпуска BMW:G20 и MINI:F56 для smoke-тестов.",
+    "Правила вне подтверждённого охвата: unverified — 1, conflict — 0."
+  ],
+  "schema_version": "1"
+}

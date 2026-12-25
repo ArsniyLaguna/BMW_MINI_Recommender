@@ -1,0 +1,29 @@
+{
+  "catalog_version": "a05-0b7a1f5517750ecb26c1fe664b92d9acce7a18d79783b9f03df532a438e65097",
+  "files": {
+    "car_models.csv": {
+      "rows": 33,
+      "sha256": "c1f75c5d8f38aa56bd17f146b6678d99a670a1b5a268f23929774d9fe02e26d0"
+    },
+    "categories.csv": {
+      "rows": 7,
+      "sha256": "681fcdf2dd38ef91592d4dc853d89dd94c0141631ec2dc1e6a2edfb624c80bcd"
+    },
+    "compatibility.csv": {
+      "rows": 592,
+      "sha256": "de38ca76b1b0f3fcefd1aab2dafa823c770061a7681f11a16f394e5c2e0f54d8"
+    },
+    "features.csv": {
+      "rows": 52,
+      "sha256": "d68cafcc25ff7762a5efcc29706d9f1b9a9fe66730a14fe651b075f8f7d985a0"
+    }
+  },
+  "gaps": [
+    "Охват выпуска: кузовов — 33, функций — 52. Цель ТЗ: 40–70 кузовов, 150–300 функций.",
+    "Функции без допуска A05 оставлены в staging вместе с правилами: 31.",
+    "Охват годов и проверка правил унаследованы из staging. Различия по рынкам, блокам и ПО покрыты частично.",
+    "Кузова без правил допущенных функций: MINI:F65, MINI:F66, MINI:F67.",
+    "Правила вне подтверждённого охвата: unverified — 16, conflict — 0."
+  ],
+  "schema_version": "1"
+}
