@@ -1,0 +1,1 @@
+{% if row.price_min != None %}<p>От {{ row.price_min }} ₽{% if row.price_max != None and row.price_max != row.price_min %} до {{ row.price_max }} ₽{% endif %}</p>{% elif row.price_max != None %}<p>До {{ row.price_max }} ₽</p>{% endif %}

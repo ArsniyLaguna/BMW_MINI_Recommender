@@ -2,11 +2,11 @@
 
 from django.contrib import admin
 from django.urls import include, path
-from django.views.generic import TemplateView
+from apps.recommendations.views import home
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("", TemplateView.as_view(template_name="home.html"), name="home"),
+    path("", home, name="home"),
     path("", include("apps.accounts.urls")),
     path("", include("apps.vehicles.urls")),
     path("", include("apps.catalog.urls")),

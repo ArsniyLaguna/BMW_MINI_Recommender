@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 244" fill="none" stroke="#e0f5ff" stroke-width="1.5" stroke-linejoin="round">
+<defs>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#b6e1ff" stop-opacity=".42"/><stop offset=".6" stop-color="#67bdff" stop-opacity=".15"/><stop offset="1" stop-color="#052674" stop-opacity=".62"/></linearGradient>
+ <g id="spoke"><path d="M-3 -8L-8 -28L-4 -29L0 -16L5 -29L8 -27L3 -8"/></g>
+ <g id="wheel"><circle r="42" stroke-width="2.3" fill="#103f98"/><circle r="33"/><circle r="30"/><circle r="21" opacity=".4"/>
+ <use href="#spoke"/><use href="#spoke" transform="rotate(45)"/><use href="#spoke" transform="rotate(90)"/><use href="#spoke" transform="rotate(135)"/><use href="#spoke" transform="rotate(180)"/><use href="#spoke" transform="rotate(225)"/><use href="#spoke" transform="rotate(270)"/><use href="#spoke" transform="rotate(315)"/><circle r="7"/><circle r="3" fill="#fff"/></g>
+</defs>
+<g opacity=".45" stroke-width=".8"><path d="M0 198H640M15 52H610M145 24V224M504 24V224M42 154H620M46 96V201M589 70V201" stroke-dasharray="7 6"/>
+<path d="M145 214H504M139 220l12 -12M498 220l12 -12M612 52V198M606 58l12 -12M606 204l12 -12"/>
+<circle cx="145" cy="155" r="52"/><circle cx="504" cy="155" r="52"/></g>
+<path d="M14 198H616" opacity=".8"/>
+<path stroke-width="2.3" fill="url(#body)" d="M45 174L53 154L51 139Q56 123 82 114Q112 102 215 96L286 60Q302 52 365 52C410 52 427 58 469 77L514 94L578 101L581 106L578 111L583 131L591 140L587 171L557 178L550 176C564 82 445 84 458 180L192 182C200 82 88 84 99 180L61 179Z"/>
+<path fill="#0b398d" d="M233 96L293 65Q310 57 366 57Q401 57 428 67L483 94L458 95L451 90L419 96Z"/>
+<path d="M338 57L330 96H341L345 57M441 74L460 95M223 99L218 107L214 161L220 175H414L428 146L439 97M204 114L464 103L547 101M202 127L454 115M218 165L432 151M195 177L450 171M67 127L103 122M96 124L83 135L59 136L57 131M71 140L85 142L80 150H55M55 155L80 154L91 173L51 173M63 157L74 168H57M534 107L578 109L579 119L559 118ZM557 123L583 130M557 154L588 149M555 169L584 162M389 110h20v4h-20z"/>
+<path fill="#98d4ff" d="M251 98L247 92L260 85Q275 83 274 92L266 97Z"/>
+<path stroke-width="3" d="M65 130L84 128L91 125M548 111L574 114"/>
+<use href="#wheel" x="145" y="155"/><use href="#wheel" x="504" y="155"/>
+<g font-family="monospace" font-size="10" letter-spacing="2" fill="#cfe5ff" stroke="none"><text x="298" y="228">A — A</text><text x="495" y="40">01 / 03</text></g>
+</svg>

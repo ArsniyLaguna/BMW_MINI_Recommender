@@ -1,0 +1,106 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Подбор функций · BMW / MINI</title>
+  <link rel="stylesheet" href="{% static 'picker.css' %}">
+  <script defer src="{% static 'picker.js' %}"></script>
+</head>
+<body>
+<header><nav>
+  <a class="brand" href="{% url 'home' %}"><i></i> BMW <span>/</span> MINI</a>
+  <a href="#how">Как это работает <b>?</b></a>
+</nav></header>
+<main>
+  <section class="hero">
+    <div class="kicker">ПЕРСОНАЛЬНЫЙ ПОДБОР</div>
+    <h1>Функции для вашего авто</h1>
+    <p>Укажите комплектацию и интересы, чтобы найти подходящие функции и опции дооснащения.</p>
+  </section>
+  {% if error %}<p role="alert" class="notice">{{ error }}</p>{% endif %}
+  {% if form %}
+  <form method="post" id="rank" action="#results">{% csrf_token %}<input type="hidden" name="action" value="rank"></form>
+  <div class="grid">
+    <section class="panel vehicle" id="vehicle">
+      <h2><small>01</small> Автомобиль</h2>
+      <form method="post" action="#vehicle" autocomplete="off" id="decode">
+        {% csrf_token %}
+        <label for="vin">VIN автомобиля</label>
+        <div class="line"><input id="vin" name="vin" placeholder="17 символов" maxlength="17" required autocomplete="off" autocapitalize="characters" spellcheck="false">
+        <button class="light" name="action" value="vin">Распознать</button></div>
+        <p class="hint">VIN отправляется в NHTSA vPIC для расшифровки.</p>
+      </form>
+      {% if vin_message %}<div class="notice" role="status">{% if match %}<strong>{{ match }} · {{ form.year.value }}</strong><br>{% endif %}{{ vin_message }}</div>{% endif %}
+      <div class="separator">{% if match %}Подтвердите данные ниже{% else %}или выберите вручную{% endif %}</div>
+      <label for="id_car_key">{{ form.car_key.label }}</label>{{ form.car_key }}{{ form.car_key.errors }}
+      <div class="pair">
+        <div><label for="id_year">{{ form.year.label }}</label>{{ form.year }}{{ form.year.errors }}<div id="years" class="hint"></div></div>
+        <div><label for="id_head_unit">{{ form.head_unit.label }}</label>{{ form.head_unit }}{{ form.head_unit.errors }}</div>
+      </div>
+      <details id="equipment" {% if form.errors %}open{% endif %}>
+        <summary>Уточнить оснащение</summary>
+        <p class="hint">Указывайте только известное оборудование. Неизвестные опции можно проверить после подбора.</p>
+        {% for field in equipment %}<div class="option"><label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{{ field.errors }}</div>{% endfor %}
+        {% if form.sa_codes %}{{ form.sa_codes.label_tag }} {{ form.sa_codes }} {{ form.sa_codes.errors }}{% endif %}
+      </details>
+    </section>
+    <section class="panel prefs">
+      <h2><small>02</small> Ваши интересы</h2>
+      <p>Чем выше значение, тем важнее для вас категория.</p>
+      {% for field in interests %}
+      <div class="slider"><label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}<output for="{{ field.id_for_label }}"></output>{{ field.errors }}</div>
+      {% endfor %}
+      <div class="scale"><span>Не важно</span><span>Очень важно</span></div>
+    </section>
+  </div>
+  <section class="panel methods">
+    <h2 id="methods"><small>03</small> Алгоритм подбора</h2>
+    <div class="choices">{% for key, info in algorithms.items %}
+      <label><input type="radio" name="algorithm" value="{{ key }}" form="rank" {% if key == form.algorithm.value %}checked{% endif %}>
+      <strong>{{ info.0 }}</strong><span>{{ info.1 }}</span></label>
+    {% endfor %}</div>{{ form.algorithm.errors }}
+    <div class="actions">
+      <form method="post" action="#results">{% csrf_token %}
+        <button class="demo" name="action" value="demo">Загрузить пример KNN ↗</button>
+        <div class="hint">BMW G20 · 2021 · синтетическая история</div>
+      </form>
+      <button form="rank" class="primary">Подобрать функции <span>→</span></button>
+    </div>
+  </section>
+  {{ models|json_script:"models" }}{{ by_body|json_script:"by-body" }}
+  <div id="results">
+    {% if form.errors %}<div role="alert" class="notice">Проверьте поля анкеты. <a href="#vehicle">Вернуться к форме</a></div>{% endif %}
+    {% if result %}
+      <section class="panel">
+        <div class="kicker">{{ method }} · {{ form.car_key.value }} · {{ form.year.value }}</div>
+        <h2>Рекомендации <span>{{ result.recommendations|length }}</span></h2>
+        {% if demo %}<p class="notice">Демонстрация KNN · Загружены автомобиль, оснащение, интересы и история синтетического профиля из демонстрационного набора. Обычный расчёт выполняется без истории.</p>{% endif %}
+        {% if result.message %}<p role="status" class="notice">{{ result.message }}</p>{% endif %}
+        {% if method == 'KNN' and not demo %}<a href="#methods">Перейти к примеру KNN</a>{% endif %}
+        {% if not result.recommendations and not result.message %}<p>Подходящих функций пока нет.</p>{% endif %}
+        {% if result.recommendations %}<p>Балл из 100 отражает интерес к функции. Совместимость проверяется отдельно.</p>{% endif %}
+        {% for row in result.recommendations %}
+          <article class="recommendation"><div><div class="tag">{{ row.category }} · {% if row.compatibility_status == 'retrofit_required' %}Нужно дооснащение{% else %}Совместимо{% endif %}</div>
+          <h3>{{ row.name }}</h3><p>{{ row.description }}</p><div class="hint">{{ row.reason }}</div>
+          {% include "price.html" %}</div><b>{{ row.points }}<small>/100</small></b></article>
+        {% endfor %}
+        {% if result.unknown %}
+        <details class="unknown" open><summary>Требуется уточнение · {{ result.unknown|length }}</summary>
+        {% for row in result.unknown %}<article><h3>{{ row.name }}</h3><p>{{ row.reason }}. {{ row.conditions }}</p>
+        {% if row.alternatives %}<div class="hint">Проверьте: {{ row.alternatives|join:" или " }}</div>{% endif %}
+        {% include "price.html" %}</article>{% endfor %}</details>{% endif %}
+        <a href="#vehicle">↑ Изменить параметры</a>
+      </section>
+    {% endif %}
+  </div>
+  {% endif %}
+  <details id="how"><summary>Как это работает</summary>
+    <p>Введите VIN или выберите кузов и год. После расшифровки проверьте данные в форме. VIN не определяет всю комплектацию. Уточните оборудование и выберите интересы.</p>
+    <p>Сначала каталог отсеивает несовместимые функции. Затем выбранный алгоритм сортирует подходящие. Для KNN нужна история, поэтому предусмотрен отдельный синтетический пример. Обычный подбор анонимный.</p>
+    <p>Модели обучены на синтетических данных. В каталоге пока нет цен. Перед установкой подтвердите совместимость у специалиста.</p>
+  </details>
+</main>
+</body></html>
