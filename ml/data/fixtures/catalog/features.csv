@@ -1,0 +1,4 @@
+feature_key,category_key,name,description,implementation_type,price_min,price_max,complexity,source_url
+bluetooth_audio_streaming,multimedia,Потоковое аудио по Bluetooth,Добавляет воспроизведение аудио с подключённого устройства по Bluetooth.,coding,,,low,https://bimmercode.app/vehicles/g20/
+digital_speed,instruments,Цифровая индикация скорости,Показывает текущую скорость числом в меню бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/g01/
+idrive_ringtone,multimedia,Мелодия входящего вызова,Настраивает сигнал телефонного вызова через iDrive.,coding,,,low,https://bimmercode.app/vehicles/g20/

@@ -1,0 +1,75 @@
+{
+  "cars": {
+    "BMW:G20": {
+      "note": "Модельные годы США. Нижняя граница — пресс-релиз BMW о седане седьмого поколения, верхняя — страница BMW USA о MY2026. Седан G20 без G21 и M3.",
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0285572EN_US/the-all-new-2019-bmw-3-series",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T09:31:29Z"
+    },
+    "MINI:F56": {
+      "note": "Трёхдверный F56 подтверждён каталогом BMW Group Slovenia за март 2023. В пресс-пакете MINI за июнь 2014 трёхдверка уже описана как вышедшая на рынок. MINI USA включает 2-Door Hardtop в MY 2024.",
+      "source_url": "https://bimmercode.app/vehicles/mini/cooper/f56/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:15:26Z"
+    }
+  },
+  "catalog_version": "a05-adf1c8f2dd07d71325d9f3e4f0aaa0794d4947e740585299600d87674b485e75",
+  "features": {
+    "bluetooth_audio_streaming": {
+      "note": "Добавляет воспроизведение аудио с подключённого устройства по Bluetooth. MINI, исходная карточка «Потоковое аудио по Bluetooth»: Включает воспроизведение музыки со смартфона через Bluetooth. Источник https://bimmercode.app/vehicles/f56/ (verified, 2026-12-24T10:15:26Z). Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO.",
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:20:04Z"
+    },
+    "digital_speed": {
+      "note": "В каталоге описана индикация в бортовом компьютере. Сведения о требуемой приборной панели указаны в каждом правиле. MINI, исходная карточка «Цифровая индикация скорости»: Показывает текущую скорость числом в меню бортового компьютера. Источник https://bimmercode.app/vehicles/f56/ (verified, 2026-12-24T10:15:26Z). Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге.",
+      "source_url": "https://bimmercode.app/vehicles/g01/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T09:31:29Z"
+    },
+    "idrive_ringtone": {
+      "note": "Настраивает сигнал телефонного вызова через iDrive. MINI, исходная карточка «Мелодия входящего звонка iDrive»: Позволяет выбрать мелодию звонка, воспроизводимую через мультимедиа. Источник https://bimmercode.app/vehicles/f56/ (verified, 2026-12-24T10:15:26Z). Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона.",
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:20:04Z"
+    }
+  },
+  "rules": {
+    "bmw_g20_bluetooth_audio_streaming_01": {
+      "note": "Документированный блок HU_NBT_EVO. Добавляет воспроизведение аудио с подключённого устройства по Bluetooth.",
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:20:04Z"
+    },
+    "bmw_g20_digital_speed_01": {
+      "note": "Бортовой компьютер в приборной панели KOMBI_CT_RD1. Индикация выбирается кнопкой бортового компьютера. Блок подтверждается диагностикой. Страница охватывает несколько кузовов. Требуется подтверждение на отдельном кузове и версии ПО.",
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verification_status": "unverified",
+      "verified_at": null
+    },
+    "bmw_g20_idrive_ringtone_01": {
+      "note": "Документированный блок HU_NBT_EVO. Настраивает сигнал телефонного вызова через iDrive.",
+      "source_url": "https://bimmercode.app/vehicles/g20/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:20:04Z"
+    },
+    "mini_f56_bluetooth_audio_streaming_01": {
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO.",
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:15:26Z"
+    },
+    "mini_f56_digital_speed_01": {
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге.",
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:15:26Z"
+    },
+    "mini_f56_idrive_ringtone_01": {
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона.",
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verification_status": "verified",
+      "verified_at": "2026-12-24T10:15:26Z"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+feature_key,category_key,name,description,implementation_type,price_min,price_max,complexity,source_url
+acoustic_lock_confirmation,comfort,Звуковое подтверждение запирания,Добавляет звуковое подтверждение запирания и отпирания автомобиля.,coding,,,medium,https://bimmercode.app/vehicles/i3/
+acoustic_lock_confirmation_checkbox,comfort,Пункт звукового подтверждения в меню,Показывает в iDrive настройку сигнала запирания и отпирания.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_duration,comfort,Длительность звукового подтверждения,Регулирует длительность звука при запирании или отпирании.,coding,,,low,https://bimmercode.app/vehicles/g20/
+acoustic_lock_confirmation_frequency,comfort,Тон звука запирания,Выбирает высоту тона сигнала штатной сигнализации.,coding,,,low,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_volume,comfort,Громкость звука запирания,Настраивает громкость сигнала штатной сигнализации.,coding,,,low,https://bimmercode.app/vehicles/f56/
+active_sound_design_off,multimedia,Отключение имитации звука двигателя в салоне,Позволяет отключить электронную имитацию звука двигателя через штатную аудиосистему.,coding,,,low,https://bimmercode.app/vehicles/g20/
+am_radio,multimedia,Диапазон AM,Позволяет включить функцию приёма радиостанций диапазона AM.,coding,,,low,https://bimmercode.app/vehicles/i3/
+ambient_light_brightness_independent,lighting,Независимая яркость подсветки салона,Разделяет регулировку яркости интерьерной подсветки и подсветки приборов.,coding,,,low,https://bimmercode.app/vehicles/i3/
+ambient_light_color,lighting,Цвет интерьерной подсветки,Настраивает цвет совместимой подсветки салона.,coding,,,low,https://bimmercode.app/vehicles/g20/
+auto_steering_wheel_heating,climate,Автоматический подогрев руля,Позволяет включать подогрев руля при установленном пороге наружной температуры.,coding,,,medium,https://bimmercode.app/vehicles/i4/
+bluetooth_audio_streaming,multimedia,Потоковое аудио по Bluetooth,Добавляет воспроизведение аудио с подключённого устройства по Bluetooth.,coding,,,low,https://bimmercode.app/vehicles/g20/
+carplay_fullscreen,multimedia,Полноэкранный Apple CarPlay,Расширяет интерфейс уже активированного CarPlay на весь дисплей.,coding,,,medium,https://bimmercode.app/vehicles/g30/
+climate_ac_auto,climate,Кондиционер в автоматическом режиме,Позволяет настроить включение кондиционера вместе с режимом AUTO.,coding,,,low,https://bimmercode.app/vehicles/g01/
+climate_ac_memory,climate,Память настройки кондиционера,Восстанавливает последнее состояние кондиционера при запуске.,coding,,,low,https://bimmercode.app/vehicles/g01/
+climate_ac_on_recirculation,climate,Кондиционер при рециркуляции,Позволяет включать кондиционер вместе с режимом рециркуляции.,coding,,,low,https://bimmercode.app/vehicles/g20/
+climate_auto_recirculation,climate,Автоматическая рециркуляция воздуха,Настраивает доступность автоматического управления рециркуляцией воздуха.,coding,,,low,https://bimmercode.app/vehicles/g01/
+climate_auto_to_manual_settings,climate,Перенос настроек климата при смене режима,Применяет настройки AUTO при переходе к ручному режиму.,coding,,,low,https://bimmercode.app/vehicles/g01/
+climate_display_color,climate,Смена цвета дисплея климата,Настраивает переключение цвета дисплея климата между белым и оранжевым.,coding,,,low,https://bimmercode.app/vehicles/i3/
+climate_recirculation_memory,climate,Память режима циркуляции воздуха,Восстанавливает последний режим циркуляции воздуха при запуске.,coding,,,low,https://bimmercode.app/vehicles/g01/
+digital_speed,instruments,Цифровая индикация скорости,Показывает текущую скорость числом в меню бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/g01/
+fuel_consumption_scale_max,instruments,Шкала расхода топлива,Настраивает верхнюю границу шкалы показания расхода топлива.,coding,,,low,https://bimmercode.app/vehicles/g20/
+g_meter_scale,instruments,Шкала индикатора ускорения,Настраивает верхнюю границу шкалы показателя перегрузки в iDrive.,coding,,,low,https://bimmercode.app/vehicles/g20/
+idrive_cover_artwork,multimedia,Обложка композиции в iDrive,Позволяет показывать обложку альбома рядом со сведениями о композиции.,coding,,,low,https://bimmercode.app/vehicles/g20/
+idrive_ringtone,multimedia,Мелодия входящего вызова,Настраивает сигнал телефонного вызова через iDrive.,coding,,,low,https://bimmercode.app/vehicles/g20/
+idrive_shutdown_on_door_open,multimedia,Выключение мультимедиа при открытии двери,Настраивает автоматическое выключение iDrive после открытия водительской двери.,coding,,,low,https://bimmercode.app/vehicles/f56/
+idrive_startup_volume_limit,multimedia,Предел громкости при запуске iDrive,"Ограничивает громкость, восстанавливаемую при следующем запуске мультимедиа.",coding,,,low,https://bimmercode.app/vehicles/g01/
+idrive_volume_popup,multimedia,Индикатор громкости iDrive,Добавляет всплывающий индикатор при изменении громкости.,coding,,,low,https://bimmercode.app/vehicles/g20/
+mirror_fold_on_comfort_close,comfort,Складывание зеркал при комфортном закрытии,Складывает наружные зеркала с электроприводом во время штатного комфортного закрытия.,coding,,,low,https://bimmercode.app/vehicles/i3/
+mirror_fold_on_lock,comfort,Складывание зеркал при запирании,Автоматически складывает наружные зеркала при запирании и раскладывает при отпирании.,coding,,,low,https://bimmercode.app/vehicles/i3/
+mirror_unfold_on_comfort_open,comfort,Раскладывание зеркал при отпирании,Раскладывает наружные зеркала при комфортном открытии.,coding,,,low,https://bimmercode.app/vehicles/g20/
+service_history_idrive,multimedia,История обслуживания в iDrive,Позволяет показывать существующие сведения об обслуживании в меню iDrive.,coding,,,low,https://bimmercode.app/vehicles/g20/
+sport_displays_color,instruments,Цвет спортивных индикаторов iDrive,Меняет оформление спортивных индикаторов на экране iDrive.,coding,,,low,https://bimmercode.app/vehicles/g20/
+sport_displays_idrive,instruments,Спортивные индикаторы iDrive,Показывает доступные показатели мощности и крутящего момента в мультимедиа.,coding,,,medium,https://bimmercode.app/vehicles/g20/
+sport_displays_values,instruments,Набор спортивных показаний iDrive,"Настраивает набор величин, отображаемых спортивными индикаторами.",coding,,,low,https://bimmercode.app/vehicles/g20/
+startup_logo_cluster,instruments,Загрузочный логотип приборной панели,Настраивает заставку при включении приборной панели.,coding,,,low,https://bimmercode.app/vehicles/g20/
+startup_logo_idrive,multimedia,Загрузочная анимация iDrive,Настраивает оформление анимации запуска головного устройства.,coding,,,low,https://bimmercode.app/vehicles/g20/
+startup_screen_idrive,multimedia,Начальный экран iDrive,Позволяет выбрать оформление экрана запуска мультимедиа.,coding,,,low,https://bimmercode.app/vehicles/g20/
+steering_wheel_heating_memory,climate,Память подогрева руля,Восстанавливает использованное состояние подогрева руля при запуске.,coding,,,low,https://bimmercode.app/vehicles/i4/
+tire_pressure_temperature_display,instruments,Давление и температура шин,Добавляет температуру шин к штатным показаниям давления при наличии данных датчиков.,coding,,,medium,https://bimmercode.app/vehicles/g20/
+tire_status_cluster_widget,instruments,Виджет шин на приборной панели,Показывает давление и температуру шин на приборной панели.,coding,,,low,https://bimmercode.app/vehicles/i4/
+trip_average_reset_interval,instruments,Интервал сброса средних показаний,Настраивает сброс средней скорости и среднего расхода в бортовом компьютере.,coding,,,low,https://bimmercode.app/vehicles/i8/
+trip_computer_blank_item,instruments,Пустой экран бортового компьютера,Позволяет добавить пустой пункт в цикл экранов бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/g20/
+trip_computer_date,instruments,Дата в бортовом компьютере,Добавляет отображение даты в меню бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/f48/
+welcome_light_duration,lighting,Длительность приветственного света,Позволяет выбрать время работы приветственной подсветки.,coding,,,low,https://bimmercode.app/vehicles/i3/
+welcome_lights_activation,lighting,Положение выключателя приветственного света,"Настраивает, при каких положениях выключателя срабатывает приветственная подсветка.",coding,,,low,https://bimmercode.app/vehicles/i3/
+welcome_lights_brightness,lighting,Яркость приветственного света,Настраивает яркость совместимой штатной приветственной подсветки.,coding,,,low,https://bimmercode.app/vehicles/i3/
+welcome_lights_darkness_only,lighting,Приветственный свет в темноте,Позволяет ограничить срабатывание приветственной подсветки тёмным временем.,coding,,,low,https://bimmercode.app/vehicles/g20/
+welcome_lights_design_lights,lighting,Декоративные огни в приветственном свете,Настраивает участие штатных декоративных огней в приветственном сценарии.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_license_plate,lighting,Подсветка номера в приветственном свете,Настраивает участие штатной подсветки номерного знака в приветственном сценарии.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_front,lighting,Передние габариты в приветственном свете,Настраивает участие передних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_rear_inner,lighting,Внутренние задние габариты в приветственном свете,Настраивает участие внутренних задних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_rear_outer,lighting,Наружные задние габариты в приветственном свете,Настраивает участие наружных задних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/

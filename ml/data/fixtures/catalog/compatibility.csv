@@ -1,0 +1,7 @@
+rule_key,car_key,feature_key,year_from,year_to,requirements_json,outcome,source_url,verification_status
+bmw_g20_bluetooth_audio_streaming_01,BMW:G20,bluetooth_audio_streaming,,,"{""head_units_any"":[""HU_NBT_EVO""],""equipment_all"":[],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/g20/,verified
+bmw_g20_digital_speed_01,BMW:G20,digital_speed,,,"{""head_units_any"":[],""equipment_all"":[""ecu_kombi_ct_rd1""],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/g20/,unverified
+bmw_g20_idrive_ringtone_01,BMW:G20,idrive_ringtone,,,"{""head_units_any"":[""HU_NBT_EVO""],""equipment_all"":[],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/g20/,verified
+mini_f56_bluetooth_audio_streaming_01,MINI:F56,bluetooth_audio_streaming,,,"{""head_units_any"":[""HU_NBT"",""HU_NBT_EVO""],""equipment_all"":[],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/f56/,verified
+mini_f56_digital_speed_01,MINI:F56,digital_speed,,,"{""head_units_any"":[],""equipment_all"":[""ecu_kombi_i01_f56""],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/f56/,verified
+mini_f56_idrive_ringtone_01,MINI:F56,idrive_ringtone,,,"{""head_units_any"":[""HU_NBT"",""HU_NBT_EVO""],""equipment_all"":[],""sa_codes_all"":[],""regions_any"":[]}",compatible,https://bimmercode.app/vehicles/f56/,verified
