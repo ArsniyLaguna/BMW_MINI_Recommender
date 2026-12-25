@@ -29,28 +29,51 @@ def prepare_rules(car: dict, rules: list[dict], models_by_key: dict) -> list[dic
     return prepared
 
 
-def _matches_conditions(car: dict, requirements: dict) -> bool | None:
-    """Вернуть None, если часть условий нельзя подтвердить или опровергнуть."""
-    checks = []
+def _condition_checks(car: dict, requirements: dict):
+    """Вернуть значения условий вместе с ключами, пригодными для формы."""
     for group, car_field in (("head_units_any", "head_unit"), ("regions_any", "region")):
         allowed = requirements[group]
         if allowed:
             value = car.get(car_field)
-            checks.append(None if value is None else value in allowed)
+            yield group, allowed, None if value is None else value in allowed
 
     equipment = car.get("equipment") or {}
-    checks.extend(equipment.get(key) for key in requirements["equipment_all"])
+    for key in requirements["equipment_all"]:
+        yield "equipment_all", [key], equipment.get(key)
 
     required_codes = requirements["sa_codes_all"]
     if required_codes:
         codes = car.get("sa_codes")
-        checks.append(None if codes is None else set(required_codes).issubset(codes))
+        yield "sa_codes_all", required_codes, None if codes is None else set(required_codes).issubset(codes)
+
+
+def _matches_conditions(car: dict, requirements: dict) -> bool | None:
+    """Вернуть None, если часть условий нельзя подтвердить или опровергнуть."""
+    checks = [value for _, _, value in _condition_checks(car, requirements)]
 
     if False in checks:
         return False
     if None in checks:
         return None
     return True
+
+
+def unconfirmed_conditions(car: dict, rules: list[dict]) -> list[dict]:
+    """Показать недостающие данные по альтернативным подтверждённым правилам."""
+    result = []
+    for rule in rules:
+        if rule["verification_status"] != "verified":
+            continue
+        checks = list(_condition_checks(car, rule["requirements"]))
+        if any(value is False for _, _, value in checks):
+            continue
+        missing = {}
+        for group, values, value in checks:
+            if value is None:
+                missing.setdefault(group, []).extend(values)
+        if missing:
+            result.append({"outcome": rule["outcome"], "missing": missing})
+    return result
 
 
 def _result(status: str, reason: str, conditions: str, conflict: bool = False) -> dict:

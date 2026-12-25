@@ -104,7 +104,7 @@ def _request_values(vin, model_year):
     return None
 
 
-def _normalize_response(row):
+def _normalize_response(row, include_body=False):
     if row is None:
         return _result("unavailable")
     brand = _text(row.get("Make"))
@@ -124,7 +124,7 @@ def _normalize_response(row):
     error_text = _text(row.get("ErrorText"))
     clean = code == "0" and (error_text is None or re.match(r"^0(?:\s|$|-)", error_text))
     status = "ok" if clean and brand and model and year else "partial"
-    return _result(
+    result = _result(
         status,
         brand=brand,
         model=model,
@@ -133,9 +133,16 @@ def _normalize_response(row):
         fuel_type=fuel,
         displacement_l=displacement,
     )
+    if include_body:
+        result.update(
+            series=_text(row.get("Series")),
+            body_class=_text(row.get("BodyClass")),
+            doors=_text(row.get("Doors")),
+        )
+    return result
 
 
-def decode_vin(vin: str, model_year: int | None = None) -> dict:
+def decode_vin(vin: str, model_year: int | None = None, *, include_body=False) -> dict:
     """Return decoded values, keeping unreported equipment fields empty."""
     trimmed = vin.strip() if isinstance(vin, str) else ""
     normalized = trimmed.upper()
@@ -144,7 +151,7 @@ def decode_vin(vin: str, model_year: int | None = None) -> dict:
     if model_year is not None and (type(model_year) is not int or _year(model_year) is None):
         return _result("invalid", message="Укажите четырёхзначный модельный год.")
 
-    key = sha256(f"{normalized}:{model_year}".encode("ascii")).digest()
+    key = sha256(f"{normalized}:{model_year}:{include_body}".encode("ascii")).digest()
     with _lock:
         now = monotonic()
         entry = _cache.get(key)
@@ -161,7 +168,7 @@ def decode_vin(vin: str, model_year: int | None = None) -> dict:
             return _result("unavailable")
         _request_times.append(now)
 
-    result = _normalize_response(_request_values(normalized, model_year))
+    result = _normalize_response(_request_values(normalized, model_year), include_body)
     if result["status"] in ("ok", "partial"):
         with _lock:
             _cache[key] = (monotonic() + _CACHE_SECONDS, result.copy())
