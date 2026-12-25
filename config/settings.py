@@ -75,12 +75,9 @@ ASGI_APPLICATION = "config.asgi.application"
 
 DATABASES = {
     "default": {
-        "ENGINE": "django.db.backends.postgresql",
-        "NAME": env.str("POSTGRES_DB", default="bmw_mini"),
-        "USER": env.str("POSTGRES_USER", default="bmw_mini"),
-        "PASSWORD": env.str("POSTGRES_PASSWORD", default=""),
-        "HOST": env.str("POSTGRES_HOST", default="db"),
-        "PORT": env.str("POSTGRES_PORT", default="5432"),
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": BASE_DIR / env.str("SQLITE_PATH", default="db.sqlite3"),
+        "OPTIONS": {"timeout": 20},
     }
 }
 

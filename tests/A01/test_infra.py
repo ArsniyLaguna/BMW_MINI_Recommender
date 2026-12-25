@@ -12,7 +12,8 @@ def test_home_url_reverses_to_root():
 
 @pytest.mark.django_db
 def test_database_connection():
-    """Соединение с PostgreSQL из настроек работает."""
+    """Основное соединение использует SQLite."""
+    assert connection.vendor == "sqlite"
     with connection.cursor() as cursor:
         cursor.execute("SELECT 1")
         assert cursor.fetchone() == (1,)

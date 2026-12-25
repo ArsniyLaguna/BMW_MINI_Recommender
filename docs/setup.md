@@ -1,80 +1,43 @@
-# Запуск проекта BMW/MINI Recommender
+# Запуск BMW/MINI Recommender
 
-## Требования
+Нужны Python 3.12 и архив моделей Александра `BMW-MINI-ML-v1.zip`.
+Django и ML устанавливаются в одно окружение. SQLite входит в Python.
 
-- Python 3.12
-- PostgreSQL 16 (локально или контейнер)
-- Docker и Docker Compose (опционально, для запуска через compose)
+## Чистый запуск
 
-## 1. Виртуальное окружение и зависимости
+Из корня проекта на macOS или Linux:
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-## 2. Переменные окружения
-
-```bash
+python -m pip install -r requirements.txt
 cp .env.example .env
-```
-
-Заполните `.env`. Обязательные переменные: `SECRET_KEY`, `POSTGRES_DB`,
-`POSTGRES_USER`, `POSTGRES_PASSWORD`, `POSTGRES_HOST`, `POSTGRES_PORT`.
-`ML_MODEL_VERSION` задаёт версию комплекта ML-артефактов (по умолчанию `v1`).
-
-## 3. База данных
-
-### Вариант А — через Docker Compose
-
-```bash
-docker compose up -d db
-```
-
-Compose поднимает PostgreSQL 16 и веб-сервис, применяющий миграции.
-
-### Вариант Б — локальный PostgreSQL
-
-```bash
-createdb bmw_mini
-psql -c "CREATE USER bmw_mini WITH PASSWORD 'bmw_mini';"
-psql -c "ALTER DATABASE bmw_mini OWNER TO bmw_mini;"
-```
-
-Если сервер слушает unix-сокет в нестандартном каталоге (например `/tmp`),
-укажите `POSTGRES_HOST=/tmp` и пустой `POSTGRES_PASSWORD` в `.env`.
-
-## 4. Миграции и проверка
-
-```bash
-python manage.py check
+unzip /путь/к/BMW-MINI-ML-v1.zip 'ml/artifacts/v1/*' -d .
 python manage.py migrate
+python manage.py import_catalog --path ml/data/raw
+python manage.py check
+python -m pytest -q
 python manage.py runserver
 ```
 
-Главная страница — http://127.0.0.1:8000/.
+В Windows PowerShell используйте `py -3.12 -m venv .venv`,
+`.venv\Scripts\Activate.ps1` и `Copy-Item .env.example .env`.
+Распакуйте архив в отдельную папку через `Expand-Archive`, затем перенесите
+`ml/artifacts/v1` в папку `ml/artifacts` проекта. Исходники ML берутся из Git.
+Для общей копии установите своё значение `SECRET_KEY` в `.env`.
 
-## 5. Тесты
+Путь к базе задаёт `SQLITE_PATH`, по умолчанию это `db.sqlite3` в корне.
+Импорт сверяет манифест и заменяет четыре таблицы каталога в одной транзакции.
+Повторный импорт той же версии сохраняет состав каталога.
+Ключ `ML_MODEL_VERSION` выбирает каталог артефактов, по умолчанию `v1`.
+Подробности воспроизведения комплекта есть в [инструкции ML](../ml/README.md).
 
-```bash
-pytest
-```
+## Docker
 
-Для тестов используется та же PostgreSQL из `.env`; pytest-django создаёт
-отдельную тестовую базу.
+После подготовки `.env` и распаковки артефактов выполните `docker compose up --build`.
+Compose применяет миграции, импортирует каталог и хранит SQLite в томе `sqlite_data`.
 
-## 6. Запуск через Docker Compose целиком
+## Состояние этой ветки
 
-```bash
-cp .env.example .env
-docker compose up --build
-```
-
-Веб-сервис доступен на http://127.0.0.1:8000/, миграции применяются при старте.
-
-## Примечания
-
-- Каталог `.venv/` и файл `.env` в репозиторий не попадают.
-- CI (`.github/workflows/ci.yml`) поднимает PostgreSQL как service-контейнер и
-  выполняет `manage.py check` и `pytest` на Python 3.12.
+Инфраструктура, каталог и модели готовы к подключению страницы.
+Одностраничный интерфейс реализуется в ветке Александра.
