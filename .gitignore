@@ -17,3 +17,12 @@ ml/data/processed/
 ml/artifacts/
 *.cbm
 *.joblib
+*.pkl
+*.parquet
+# Django artefacts
+staticfiles/
+media/
+# Local tooling
+.mypy_cache/
+.ruff_cache/
+.vscode/
