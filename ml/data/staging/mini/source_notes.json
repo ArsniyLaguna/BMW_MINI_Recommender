@@ -1,0 +1,2559 @@
+{
+  "catalog_version": "a04-mini-local-2026-12-24-v2",
+  "cars": {
+    "MINI:F54": {
+      "source_url": "https://bimmercode.app/vehicles/mini/clubman/f54/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Поколение представлено в 2015 году. BMW Group сообщает о завершении производства 5 февраля 2024 года."
+    },
+    "MINI:F55": {
+      "source_url": "https://bimmercode.app/vehicles/mini/cooper/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Пятидверный F55 подтверждён каталогом BMW Group Slovenia за март 2023. Премьера описана в пресс-пакете MINI за июнь 2014. Для США MINI выделяет 4-Door Hardtop в MY 2024."
+    },
+    "MINI:F56": {
+      "source_url": "https://bimmercode.app/vehicles/mini/cooper/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Трёхдверный F56 подтверждён каталогом BMW Group Slovenia за март 2023. В пресс-пакете MINI за июнь 2014 трёхдверка уже описана как вышедшая на рынок. MINI USA включает 2-Door Hardtop в MY 2024."
+    },
+    "MINI:F57": {
+      "source_url": "https://bimmercode.app/vehicles/mini/convertible/f57/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Глобальный пресс-пакет MINI указывает продажи с марта 2016. Диапазон BimmerCode до 2024 включает модельный 2024 MINI USA. BMW Group сообщает об окончании производства в Nedcar в 2023 году."
+    },
+    "MINI:F60": {
+      "source_url": "https://bimmercode.app/vehicles/mini/countryman/f60/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "F60 подтверждён каталогом BMW Group Slovenia за март 2023. Пресс-пакет MINI UK датирует первые поставки февралем 2017. MINI USA включает Countryman этого поколения в MY 2024."
+    },
+    "MINI:F65": {
+      "source_url": "https://www.press.bmwgroup.com/slovenia/article/attachment/T0455923SL/644705#page=1",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Итальянские материалы BMW Group подтверждают производство F65 с июля 2024. В каталоге BMW Group Slovenia за март 2026 есть F65. Карточка кузова без правил кодирования."
+    },
+    "MINI:F66": {
+      "source_url": "https://www.press.bmwgroup.com/slovenia/article/attachment/T0455923SL/644705#page=1",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Итальянские материалы BMW Group подтверждают производство F66 в 2024 году. В каталоге BMW Group Slovenia за март 2026 есть F66. Карточка кузова без правил кодирования."
+    },
+    "MINI:F67": {
+      "source_url": "https://www.press.bmwgroup.com/slovenia/article/attachment/T0455923SL/644705#page=1",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "В 2024 году BMW Group сообщила о начале выпуска нового кабриолета в Оксфорде. В каталоге BMW Group Slovenia за март 2026 есть F67. Карточка кузова без правил кодирования."
+    }
+  },
+  "features": {
+    "digital_speed": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mirror_fold_on_lock": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Работает с брелоком или Comfort Access. Для кузова F57 документация явно исключает функцию."
+    },
+    "acoustic_lock_confirmation": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "welcome_light_duration": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "acoustic_lock_confirmation_checkbox": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "acoustic_lock_confirmation_duration": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "acoustic_lock_confirmation_frequency": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "acoustic_lock_confirmation_volume": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "active_sound_design_off": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "climate_ac_auto": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "climate_ac_memory": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "climate_recirculation_memory": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "climate_auto_recirculation": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "climate_display_color": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "ambient_light_brightness_independent": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "bluetooth_audio_streaming": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "idrive_startup_volume_limit": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "idrive_ringtone": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "idrive_shutdown_on_door_open": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "carplay_fullscreen": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "comfort_close": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "comfort_close_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "comfort_close_front_windows_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "comfort_close_sunroof_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного закрытия."
+    },
+    "comfort_close_with_comfort_access": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется Comfort Access. BimmerCode исключает кабриолеты."
+    },
+    "comfort_close_with_key": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "comfort_open": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "comfort_open_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "comfort_open_rear_windows_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "comfort_open_sunroof_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного открытия."
+    },
+    "comfort_open_with_key": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "rear_camera_hitch_zoom": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "service_history_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "startup_logo_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "startup_screen_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "tire_pressure_temperature_display": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "idrive_volume_popup": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "lock_after_driving_checkbox": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "auto_relock_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "auto_unlock_ignition_off": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "comfort_entry_seat": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: CFAS_PLX_1. Для водительского сиденья выбран блок CFAS_PLX_1. Нужна электрорегулировка с памятью. Охват предварительно ограничен F54 и F60."
+    },
+    "comfort_entry_seat_travel": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: CFAS_PLX_1. Режим комфортной посадки должен работать. Предусмотрены значения 10–100 мм. Защитная зона сиденья не изменяется."
+    },
+    "hud_music_lists": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "hud_sport_displays": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "trip_average_reset_interval": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "trip_computer_date": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "trip_computer_blank_item": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "fuel_consumption_scale_max": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "door_handle_lights_reverse": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mirror_tilt_in_reverse": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mirror_tilt_in_reverse_amount": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mirror_fold_on_comfort_close": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуются электроскладывание и работающий режим комфортного закрытия. Кабриолеты явно исключены."
+    },
+    "mirror_unfold_on_comfort_open": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Нужны электропривод и работающий режим комфортного открытия. F57 оставлен вне охвата из-за исключений в смежных настройках зеркал."
+    },
+    "seat_climate_memory": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: CFAS_PLX_1. Для водительской стороны выбран блок CFAS_PLX_1. Нужен штатный подогрев. Охват предварительно ограничен F54 и F60."
+    },
+    "sport_displays_idrive": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем."
+    },
+    "sport_displays_color": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "steering_wheel_heating_memory": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "tailgate_open_delay": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "tailgate_open_after_unlock": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "video_usb_playback": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "video_playback_extra_codecs": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "welcome_lights_activation": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "welcome_lights_darkness_only": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "welcome_lights_brightness": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "welcome_lights_design_lights": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "welcome_lights_license_plate": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "welcome_lights_parking_front": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "welcome_lights_parking_rear_outer": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "welcome_lights_parking_rear_inner": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "wiper_cycle_complete_on_shutdown": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY."
+    },
+    "front_wiper_wash_cycles": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "rear_wiper_wash_cycles": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Блоки, указанные для настройки: BDC_BODY. Требуется задний стеклоочиститель. Выбор от одного до пяти взмахов."
+    }
+  },
+  "rules": {
+    "mini_f54_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f55_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f56_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f57_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f60_digital_speed_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f54_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Работает с брелоком или Comfort Access. Для кузова F57 документация явно исключает функцию."
+    },
+    "mini_f55_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Работает с брелоком или Comfort Access. Для кузова F57 документация явно исключает функцию."
+    },
+    "mini_f56_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Работает с брелоком или Comfort Access. Для кузова F57 документация явно исключает функцию."
+    },
+    "mini_f57_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "BimmerCode прямо исключает кабриолеты для этой настройки. F57 указан в карточке BimmerCode как MINI Convertible."
+    },
+    "mini_f60_mirror_fold_on_lock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Работает с брелоком или Comfort Access. Для кузова F57 документация явно исключает функцию."
+    },
+    "mini_f54_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "mini_f55_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "mini_f56_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "mini_f57_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "mini_f60_acoustic_lock_confirmation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: FZD__08. Блок FZD__08 отвечает за звук. Требование сигнализации в соседнем описании пункта iDrive сохранено как консервативное условие."
+    },
+    "mini_f54_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "mini_f55_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "mini_f56_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "mini_f57_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "mini_f60_welcome_light_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Доступны 5, 10, 15, 20, 30, 45 и 60 секунд."
+    },
+    "mini_f54_acoustic_lock_confirmation_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "mini_f55_acoustic_lock_confirmation_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "mini_f56_acoustic_lock_confirmation_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "mini_f57_acoustic_lock_confirmation_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "mini_f60_acoustic_lock_confirmation_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO, FZD__08. Отображение пункта использует головное устройство. Чтобы пункт работал, включается штатное звуковое подтверждение в FZD__08."
+    },
+    "mini_f54_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "mini_f55_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "mini_f56_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "mini_f57_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "mini_f60_acoustic_lock_confirmation_duration_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: FZD__08. У BimmerCode четыре уровня продолжительности."
+    },
+    "mini_f54_acoustic_lock_confirmation_frequency_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "mini_f55_acoustic_lock_confirmation_frequency_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "mini_f56_acoustic_lock_confirmation_frequency_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "mini_f57_acoustic_lock_confirmation_frequency_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "mini_f60_acoustic_lock_confirmation_frequency_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены три уровня частоты."
+    },
+    "mini_f54_acoustic_lock_confirmation_volume_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "mini_f55_acoustic_lock_confirmation_volume_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "mini_f56_acoustic_lock_confirmation_volume_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "mini_f57_acoustic_lock_confirmation_volume_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "mini_f60_acoustic_lock_confirmation_volume_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: FZD__08. Предусмотрены четыре уровня громкости."
+    },
+    "mini_f54_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "mini_f55_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "mini_f56_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "mini_f57_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "mini_f60_active_sound_design_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: ASD_01. Настройка относится к отдельному блоку ASD_01. Внешний акустический сигнал для пешеходов не затрагивается."
+    },
+    "mini_f54_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f55_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f56_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f57_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f60_climate_ac_auto_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f54_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f55_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f56_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f57_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f60_climate_ac_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f54_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f55_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f56_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f57_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f60_climate_recirculation_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f54_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f55_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f56_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f57_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f60_climate_auto_recirculation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f54_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f55_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f56_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f57_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f60_climate_display_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: IHKA_VA02."
+    },
+    "mini_f54_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_ambient_light_brightness_independent_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f55_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f56_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f57_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f60_bluetooth_audio_streaming_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f54_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "mini_f55_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "mini_f56_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "mini_f57_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "mini_f60_idrive_startup_volume_limit_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. В справочнике указаны ступени от 10 до 50 процентов."
+    },
+    "mini_f54_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "mini_f55_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "mini_f56_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "mini_f57_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "mini_f60_idrive_ringtone_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Среди вариантов есть мелодия MINI и мелодия телефона."
+    },
+    "mini_f54_idrive_shutdown_on_door_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_idrive_shutdown_on_door_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_idrive_shutdown_on_door_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_idrive_shutdown_on_door_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_idrive_shutdown_on_door_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "mini_f55_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "mini_f56_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "mini_f57_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "mini_f60_carplay_fullscreen_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO. Для HU_NBT_EVO BimmerCode подтверждает только версии NBTevo_X и NBTevo_Y. Наличие активного CarPlay проверяется отдельно."
+    },
+    "mini_f54_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f55_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f56_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f57_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "BimmerCode прямо исключает кабриолеты для этой настройки. F57 указан в карточке BimmerCode как MINI Convertible."
+    },
+    "mini_f60_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f54_comfort_close_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f55_comfort_close_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f56_comfort_close_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f60_comfort_close_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f54_comfort_close_front_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f55_comfort_close_front_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f56_comfort_close_front_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f60_comfort_close_front_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. 0–1,5 секунды. Требуется работающий режим комфортного закрытия."
+    },
+    "mini_f54_comfort_close_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного закрытия."
+    },
+    "mini_f55_comfort_close_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного закрытия."
+    },
+    "mini_f56_comfort_close_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного закрытия."
+    },
+    "mini_f60_comfort_close_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного закрытия."
+    },
+    "mini_f54_comfort_close_with_comfort_access_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется Comfort Access. BimmerCode исключает кабриолеты."
+    },
+    "mini_f55_comfort_close_with_comfort_access_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется Comfort Access. BimmerCode исключает кабриолеты."
+    },
+    "mini_f56_comfort_close_with_comfort_access_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется Comfort Access. BimmerCode исключает кабриолеты."
+    },
+    "mini_f57_comfort_close_with_comfort_access_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "BimmerCode прямо исключает кабриолеты для этой настройки. F57 указан в карточке BimmerCode как MINI Convertible."
+    },
+    "mini_f60_comfort_close_with_comfort_access_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется Comfort Access. BimmerCode исключает кабриолеты."
+    },
+    "mini_f54_comfort_close_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f55_comfort_close_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f56_comfort_close_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f57_comfort_close_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "BimmerCode прямо исключает кабриолеты для этой настройки. F57 указан в карточке BimmerCode как MINI Convertible."
+    },
+    "mini_f60_comfort_close_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode исключает кабриолеты."
+    },
+    "mini_f54_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "mini_f55_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "mini_f56_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "mini_f57_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "mini_f60_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. При наличии электропривода зеркала могут раскрыться. Брелок и Comfort Access указаны как разные способы."
+    },
+    "mini_f54_comfort_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "mini_f55_comfort_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "mini_f56_comfort_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "mini_f57_comfort_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "mini_f60_comfort_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. В документации указаны значения от 0,5 до 2,5 секунды."
+    },
+    "mini_f54_comfort_open_rear_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f55_comfort_open_rear_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f56_comfort_open_rear_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f57_comfort_open_rear_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f60_comfort_open_rear_windows_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются задние окна с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f54_comfort_open_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f55_comfort_open_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f56_comfort_open_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f60_comfort_open_sunroof_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный люк с электроприводом и работающий режим комфортного открытия."
+    },
+    "mini_f54_comfort_open_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_comfort_open_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_comfort_open_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_comfort_open_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_comfort_open_with_key_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "mini_f55_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "mini_f56_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "mini_f57_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "mini_f60_rear_camera_hitch_zoom_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются штатная камера заднего вида и сцепное устройство. Настройка меняет отображение крупного плана."
+    },
+    "mini_f54_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "mini_f55_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "mini_f56_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "mini_f57_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "mini_f60_service_history_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настройка отображения сама по себе не заполняет историю."
+    },
+    "mini_f54_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "mini_f55_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "mini_f56_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "mini_f57_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "mini_f60_startup_logo_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Набор анимаций различается по головным устройствам. Анимация появляется только в определённых циклах включения."
+    },
+    "mini_f54_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "mini_f55_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "mini_f56_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "mini_f57_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "mini_f60_startup_screen_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO."
+    },
+    "mini_f54_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "mini_f55_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "mini_f56_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "mini_f57_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "mini_f60_tire_pressure_temperature_display_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Требуются подходящие датчики. Изменение касается выводимых показаний штатной системы."
+    },
+    "mini_f54_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f55_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f56_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f57_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f60_idrive_volume_popup_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO."
+    },
+    "mini_f54_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "mini_f55_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "mini_f56_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "mini_f57_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "mini_f60_lock_after_driving_checkbox_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Настраивает доступность пункта меню."
+    },
+    "mini_f54_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "mini_f55_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "mini_f56_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "mini_f57_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "mini_f60_auto_relock_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны значения от 10 секунд до 10 минут."
+    },
+    "mini_f54_auto_unlock_ignition_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_auto_unlock_ignition_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_auto_unlock_ignition_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_auto_unlock_ignition_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_auto_unlock_ignition_off_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_comfort_entry_seat_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Для водительского сиденья выбран блок CFAS_PLX_1. Нужна электрорегулировка с памятью. Охват предварительно ограничен F54 и F60. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Clubman, ссылка приведена в README."
+    },
+    "mini_f60_comfort_entry_seat_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Для водительского сиденья выбран блок CFAS_PLX_1. Нужна электрорегулировка с памятью. Охват предварительно ограничен F54 и F60. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Countryman, ссылка приведена в README."
+    },
+    "mini_f54_comfort_entry_seat_travel_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Режим комфортной посадки должен работать. Предусмотрены значения 10–100 мм. Защитная зона сиденья не изменяется. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Clubman, ссылка приведена в README. Источник проверен 2026-12-24T10:15:26Z. Проверка требуемого оборудования возможна. Связка с реальным перемещением сиденья для этой модели требует подтверждения."
+    },
+    "mini_f60_comfort_entry_seat_travel_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Режим комфортной посадки должен работать. Предусмотрены значения 10–100 мм. Защитная зона сиденья не изменяется. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Countryman, ссылка приведена в README. Источник проверен 2026-12-24T10:15:26Z. Проверка требуемого оборудования возможна. Связка с реальным перемещением сиденья для этой модели требует подтверждения."
+    },
+    "mini_f54_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f55_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f56_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f57_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f60_hud_music_lists_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f54_hud_sport_displays_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "mini_f55_hud_sport_displays_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "mini_f56_hud_sport_displays_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "mini_f57_hud_sport_displays_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "mini_f60_hud_sport_displays_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT_EVO, KOMBI_I01_F56. Обе настройки обязательны, в KOMBI_I01_F56 и HU_NBT_EVO. Затем пункт включается в настройках HUD."
+    },
+    "mini_f54_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "mini_f55_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "mini_f56_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "mini_f57_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "mini_f60_trip_average_reset_interval_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Есть сброс после 4 часов, 8 часов, каждой поездки и ручной режим без автоматического сброса."
+    },
+    "mini_f54_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f55_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f56_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f57_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f60_trip_computer_date_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Пункт выбирается кнопкой бортового компьютера на подрулевом рычаге."
+    },
+    "mini_f54_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f55_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f56_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f57_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f60_trip_computer_blank_item_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56."
+    },
+    "mini_f54_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "mini_f55_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "mini_f56_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "mini_f57_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "mini_f60_fuel_consumption_scale_max_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: KOMBI_I01_F56. Варианты в источнике 20 и 30 литров на 100 км."
+    },
+    "mini_f54_door_handle_lights_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mini_f55_door_handle_lights_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mini_f56_door_handle_lights_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mini_f57_door_handle_lights_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mini_f60_door_handle_lights_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленная подсветка ручек."
+    },
+    "mini_f54_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mini_f55_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mini_f56_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mini_f57_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mini_f60_mirror_tilt_in_reverse_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode указывает правое зеркало, электроскладывание и положение переключателя зеркал со стороны водителя. Совместимость с правым рулем отдельно не установлена."
+    },
+    "mini_f54_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mini_f55_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mini_f56_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mini_f57_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mini_f60_mirror_tilt_in_reverse_amount_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Настраивается работающая функция наклона. Указана шкала от 10 до 100 процентов."
+    },
+    "mini_f54_mirror_fold_on_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются электроскладывание и работающий режим комфортного закрытия. Кабриолеты явно исключены."
+    },
+    "mini_f55_mirror_fold_on_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются электроскладывание и работающий режим комфортного закрытия. Кабриолеты явно исключены."
+    },
+    "mini_f56_mirror_fold_on_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются электроскладывание и работающий режим комфортного закрытия. Кабриолеты явно исключены."
+    },
+    "mini_f57_mirror_fold_on_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "BimmerCode прямо исключает кабриолеты для этой настройки. F57 указан в карточке BimmerCode как MINI Convertible."
+    },
+    "mini_f60_mirror_fold_on_comfort_close_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуются электроскладывание и работающий режим комфортного закрытия. Кабриолеты явно исключены."
+    },
+    "mini_f54_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Нужны электропривод и работающий режим комфортного открытия. F57 оставлен вне охвата из-за исключений в смежных настройках зеркал."
+    },
+    "mini_f55_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Нужны электропривод и работающий режим комфортного открытия. F57 оставлен вне охвата из-за исключений в смежных настройках зеркал."
+    },
+    "mini_f56_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Нужны электропривод и работающий режим комфортного открытия. F57 оставлен вне охвата из-за исключений в смежных настройках зеркал."
+    },
+    "mini_f60_mirror_unfold_on_comfort_open_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Нужны электропривод и работающий режим комфортного открытия. F57 оставлен вне охвата из-за исключений в смежных настройках зеркал."
+    },
+    "mini_f54_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Для водительской стороны выбран блок CFAS_PLX_1. Нужен штатный подогрев. Охват предварительно ограничен F54 и F60. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Clubman, ссылка приведена в README."
+    },
+    "mini_f60_seat_climate_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: CFAS_PLX_1. Для водительской стороны выбран блок CFAS_PLX_1. Нужен штатный подогрев. Охват предварительно ограничен F54 и F60. Комплектация сиденьями с памятью описана в пресс-пакете BMW Group Countryman, ссылка приведена в README."
+    },
+    "mini_f54_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем. Источник проверен 2026-12-24T10:15:26Z. Не найдено точное условие для проверяемой версии двигателя и ПО. BimmerCode прямо описывает случаи пустых показаний."
+    },
+    "mini_f55_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем. Источник проверен 2026-12-24T10:15:26Z. Не найдено точное условие для проверяемой версии двигателя и ПО. BimmerCode прямо описывает случаи пустых показаний."
+    },
+    "mini_f56_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем. Источник проверен 2026-12-24T10:15:26Z. Не найдено точное условие для проверяемой версии двигателя и ПО. BimmerCode прямо описывает случаи пустых показаний."
+    },
+    "mini_f57_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем. Источник проверен 2026-12-24T10:15:26Z. Не найдено точное условие для проверяемой версии двигателя и ПО. BimmerCode прямо описывает случаи пустых показаний."
+    },
+    "mini_f60_sport_displays_idrive_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": null,
+      "verification_status": "unverified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Одни головные устройства могут показать экран без показаний. Необходимо подтверждение передачи данных от блока управления двигателем. Источник проверен 2026-12-24T10:15:26Z. Не найдено точное условие для проверяемой версии двигателя и ПО. BimmerCode прямо описывает случаи пустых показаний."
+    },
+    "mini_f54_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "mini_f55_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "mini_f56_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "mini_f57_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "mini_f60_sport_displays_color_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Нужны работающие спортивные приборы."
+    },
+    "mini_f54_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "mini_f55_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "mini_f56_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "mini_f57_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "mini_f60_steering_wheel_heating_memory_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется установленный подогрев рулевого колеса. В документации предусмотрены разные сроки памяти."
+    },
+    "mini_f54_tailgate_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_tailgate_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_tailgate_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_tailgate_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_tailgate_open_delay_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "mini_f55_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "mini_f56_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "mini_f57_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "mini_f60_tailgate_open_after_unlock_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. На кнопку брелока должна быть назначена функция багажника в iDrive."
+    },
+    "mini_f54_video_usb_playback_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "mini_f55_video_usb_playback_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "mini_f56_video_usb_playback_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "mini_f57_video_usb_playback_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "mini_f60_video_usb_playback_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Охват ограничен штатными условиями доступа к видео во время стоянки."
+    },
+    "mini_f54_video_playback_extra_codecs_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "mini_f55_video_playback_extra_codecs_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "mini_f56_video_playback_extra_codecs_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "mini_f57_video_playback_extra_codecs_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "mini_f60_video_playback_extra_codecs_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: HU_NBT, HU_NBT_EVO. Источник приводит Ogg, Xvid и VCD. Условия штатного воспроизведения сохраняются."
+    },
+    "mini_f54_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "mini_f55_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "mini_f56_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "mini_f57_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "mini_f60_welcome_lights_activation_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Указаны AUTO и сочетание AUTO с положением 2."
+    },
+    "mini_f54_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_welcome_lights_darkness_only_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "mini_f55_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "mini_f56_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "mini_f57_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "mini_f60_welcome_lights_brightness_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Шкала от 10 до 100 процентов."
+    },
+    "mini_f54_welcome_lights_design_lights_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "mini_f55_welcome_lights_design_lights_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "mini_f56_welcome_lights_design_lights_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "mini_f57_welcome_lights_design_lights_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "mini_f60_welcome_lights_design_lights_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Требуются соответствующие декоративные огни."
+    },
+    "mini_f54_welcome_lights_license_plate_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "mini_f55_welcome_lights_license_plate_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "mini_f56_welcome_lights_license_plate_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "mini_f57_welcome_lights_license_plate_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "mini_f60_welcome_lights_license_plate_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. BimmerCode ограничивает настройку галогенными или ксеноновыми фарами. Речь только о приветственном сценарии."
+    },
+    "mini_f54_welcome_lights_parking_front_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "mini_f55_welcome_lights_parking_front_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "mini_f56_welcome_lights_parking_front_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "mini_f57_welcome_lights_parking_front_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "mini_f60_welcome_lights_parking_front_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Речь только о приветственном сценарии. BimmerCode упоминает отключение, полное и плавное включение."
+    },
+    "mini_f54_welcome_lights_parking_rear_outer_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f55_welcome_lights_parking_rear_outer_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f56_welcome_lights_parking_rear_outer_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f57_welcome_lights_parking_rear_outer_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f60_welcome_lights_parking_rear_outer_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f54_welcome_lights_parking_rear_inner_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f55_welcome_lights_parking_rear_inner_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f56_welcome_lights_parking_rear_inner_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f57_welcome_lights_parking_rear_inner_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f60_welcome_lights_parking_rear_inner_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Условие добавлено по требуемому физическому оборудованию. Речь только о приветственном сценарии."
+    },
+    "mini_f54_wiper_cycle_complete_on_shutdown_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f55_wiper_cycle_complete_on_shutdown_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f56_wiper_cycle_complete_on_shutdown_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f57_wiper_cycle_complete_on_shutdown_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f60_wiper_cycle_complete_on_shutdown_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY."
+    },
+    "mini_f54_front_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "mini_f55_front_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "mini_f56_front_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "mini_f57_front_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F57 ссылается на общий список настроек, в котором F57 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "mini_f60_front_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Выбор от одного до пяти взмахов."
+    },
+    "mini_f54_rear_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F54 ссылается на общий список настроек, в котором F54 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется задний стеклоочиститель. Выбор от одного до пяти взмахов."
+    },
+    "mini_f55_rear_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F55 ссылается на общий список настроек, в котором F55 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется задний стеклоочиститель. Выбор от одного до пяти взмахов."
+    },
+    "mini_f56_rear_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F56 ссылается на общий список настроек, в котором F56 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется задний стеклоочиститель. Выбор от одного до пяти взмахов."
+    },
+    "mini_f60_rear_wiper_wash_cycles_01": {
+      "source_url": "https://bimmercode.app/vehicles/f56/",
+      "verified_at": "2026-12-24T10:15:26Z",
+      "verification_status": "verified",
+      "note": "Карточка F60 ссылается на общий список настроек, в котором F60 перечислен явно. Блоки, указанные для настройки: BDC_BODY. Требуется задний стеклоочиститель. Выбор от одного до пяти взмахов."
+    }
+  }
+}

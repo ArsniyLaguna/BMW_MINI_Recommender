@@ -1,0 +1,73 @@
+feature_key,category_key,name,description,implementation_type,price_min,price_max,complexity,source_url
+digital_speed,instruments,Цифровая индикация скорости,Показывает текущую скорость числом в меню бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/f56/
+mirror_fold_on_lock,comfort,Складывание зеркал при запирании,Складывает наружные зеркала при запирании автомобиля и раскрывает их при отпирании.,coding,,,low,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation,comfort,Звуковое подтверждение запирания,Подаёт звуковой сигнал при запирании и отпирании автомобиля.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+welcome_light_duration,lighting,Длительность приветственного света,Настраивает время работы приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_checkbox,comfort,Пункт звукового подтверждения в меню,Показывает в iDrive настройку сигнала запирания и отпирания.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_duration,comfort,Длительность звука запирания,Меняет продолжительность сигнала штатной сигнализации при запирании и отпирании.,coding,,,low,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_frequency,comfort,Тон звука запирания,Выбирает высоту тона сигнала штатной сигнализации.,coding,,,low,https://bimmercode.app/vehicles/f56/
+acoustic_lock_confirmation_volume,comfort,Громкость звука запирания,Настраивает громкость сигнала штатной сигнализации.,coding,,,low,https://bimmercode.app/vehicles/f56/
+active_sound_design_off,multimedia,Отключение синтезированного звука двигателя в салоне,Отключает имитацию звука двигателя через динамики салона.,coding,,,low,https://bimmercode.app/vehicles/f56/
+climate_ac_auto,climate,Включение кондиционера в режиме AUTO,Настраивает автоматическое включение кондиционера при выборе автоматического режима климата.,coding,,,low,https://bimmercode.app/vehicles/f56/
+climate_ac_memory,climate,Память настройки кондиционера,Восстанавливает последнее состояние кондиционера при следующем запуске.,coding,,,low,https://bimmercode.app/vehicles/f56/
+climate_recirculation_memory,climate,Память режима рециркуляции,Восстанавливает последний режим циркуляции воздуха при следующем запуске.,coding,,,low,https://bimmercode.app/vehicles/f56/
+climate_auto_recirculation,climate,Автоматическая рециркуляция воздуха,Управляет доступностью автоматического режима рециркуляции.,coding,,,low,https://bimmercode.app/vehicles/f56/
+climate_display_color,climate,Смена цвета дисплея климата,Управляет переключением цвета дисплея климатической установки с белого на оранжевый.,coding,,,low,https://bimmercode.app/vehicles/f56/
+ambient_light_brightness_independent,lighting,Независимая яркость подсветки салона,Позволяет изменять яркость подсветки салона отдельно от яркости приборной панели.,coding,,,low,https://bimmercode.app/vehicles/f56/
+bluetooth_audio_streaming,multimedia,Потоковое аудио по Bluetooth,Включает воспроизведение музыки со смартфона через Bluetooth.,coding,,,low,https://bimmercode.app/vehicles/f56/
+idrive_startup_volume_limit,multimedia,Ограничение громкости при запуске iDrive,"Ограничивает громкость, которую мультимедиа восстановит после запуска.",coding,,,low,https://bimmercode.app/vehicles/f56/
+idrive_ringtone,multimedia,Мелодия входящего звонка iDrive,"Позволяет выбрать мелодию звонка, воспроизводимую через мультимедиа.",coding,,,low,https://bimmercode.app/vehicles/f56/
+idrive_shutdown_on_door_open,multimedia,Выключение мультимедиа при открытии двери,Настраивает автоматическое выключение iDrive после открытия водительской двери.,coding,,,low,https://bimmercode.app/vehicles/f56/
+carplay_fullscreen,multimedia,CarPlay на весь экран,Переводит существующую функцию Apple CarPlay в полноэкранный режим.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+comfort_close,comfort,Комфортное закрытие окон,Включает закрытие окон при удержании кнопки запирания. Зеркала складываются при наличии электропривода.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_close_delay,comfort,Задержка комфортного закрытия окон,Задаёт паузу перед закрытием окон в режиме комфортного закрытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_close_front_windows_delay,comfort,Задержка комфортного закрытия передних окон,Настраивает отдельную паузу закрытия передних окон в режиме комфортного закрытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_close_sunroof_delay,comfort,Задержка комфортного закрытия люка,Настраивает отдельную паузу закрытия люка в режиме комфортного закрытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_close_with_comfort_access,comfort,Комфортное закрытие через Comfort Access,Включает закрытие при удержании сенсора на наружной дверной ручке.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_close_with_key,comfort,Комфортное закрытие с брелока,Управляет разрешением комфортного закрытия длительным нажатием кнопки запирания брелока.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_open,comfort,Комфортное открытие окон,Включает открытие окон длительным нажатием кнопки отпирания или через Comfort Access.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_open_delay,comfort,Задержка комфортного открытия окон,Задаёт паузу перед открытием окон в режиме комфортного открытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_open_rear_windows_delay,comfort,Задержка комфортного открытия задних окон,Задаёт отдельную паузу открытия задних окон.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_open_sunroof_delay,comfort,Задержка комфортного открытия люка,Задаёт отдельную паузу открытия люка.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_open_with_key,comfort,Комфортное открытие с брелока,Управляет разрешением комфортного открытия длительным нажатием кнопки отпирания брелока.,coding,,,low,https://bimmercode.app/vehicles/f56/
+rear_camera_hitch_zoom,driver_assistance,Увеличение изображения фаркопа,Добавляет режим крупного плана сцепного устройства на штатном экране камеры.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+service_history_idrive,multimedia,Отображение сервисной истории в iDrive,Управляет видимостью раздела сервисной истории в iDrive.,coding,,,low,https://bimmercode.app/vehicles/f56/
+startup_logo_idrive,multimedia,Анимация запуска iDrive,Позволяет выбирать анимацию при запуске мультимедиа.,coding,,,low,https://bimmercode.app/vehicles/f56/
+startup_screen_idrive,multimedia,Тип экрана запуска iDrive,Выбирает анимацию или приветственный экран при запуске головного устройства.,coding,,,low,https://bimmercode.app/vehicles/f56/
+tire_pressure_temperature_display,instruments,Температура и давление шин на экране,Добавляет отображение температуры шин рядом со штатными показаниями давления.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+idrive_volume_popup,multimedia,Всплывающий индикатор громкости,Управляет отображением индикатора при изменении громкости iDrive.,coding,,,low,https://bimmercode.app/vehicles/f56/
+lock_after_driving_checkbox,comfort,Пункт запирания после начала движения,Управляет видимостью настройки автоматического запирания после начала движения в iDrive.,coding,,,low,https://bimmercode.app/vehicles/f56/
+auto_relock_delay,comfort,Интервал повторного запирания,"Настраивает интервал повторного запирания после отпирания, если ни одна дверь не открывалась.",coding,,,low,https://bimmercode.app/vehicles/f56/
+auto_unlock_ignition_off,comfort,Отпирание дверей при выключении зажигания,Управляет автоматическим отпиранием дверей после выключения зажигания.,coding,,,low,https://bimmercode.app/vehicles/f56/
+comfort_entry_seat,comfort,Отъезд водительского сиденья для посадки,Отодвигает водительское сиденье при отпирании и возвращает его при включении зажигания.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+comfort_entry_seat_travel,comfort,Ход водительского сиденья при посадке,Настраивает расстояние отъезда сиденья в работающем режиме комфортной посадки.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+hud_music_lists,instruments,Музыкальные списки на проекционном дисплее,Выводит списки музыки на штатный HUD.,coding,,,low,https://bimmercode.app/vehicles/f56/
+hud_sport_displays,instruments,Спортивные показатели на проекционном дисплее,Добавляет спортивные показатели в штатный HUD.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+trip_average_reset_interval,instruments,Интервал сброса средних значений поездки,Управляет интервалом автоматического сброса средней скорости и расхода.,coding,,,low,https://bimmercode.app/vehicles/f56/
+trip_computer_date,instruments,Дата в бортовом компьютере,Добавляет дату в последовательность показаний бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/f56/
+trip_computer_blank_item,instruments,Пустой экран в меню бортового компьютера,Управляет отображением пустого пункта в цикле экранов бортового компьютера.,coding,,,low,https://bimmercode.app/vehicles/f56/
+fuel_consumption_scale_max,instruments,Максимум шкалы расхода топлива,Меняет верхнюю границу шкалы расхода топлива на приборной панели.,coding,,,low,https://bimmercode.app/vehicles/f56/
+door_handle_lights_reverse,lighting,Подсветка ручек при движении задним ходом,Включает подсветку дверных ручек при выборе задней передачи.,coding,,,low,https://bimmercode.app/vehicles/f56/
+mirror_tilt_in_reverse,comfort,Наклон правого зеркала при движении задним ходом,"Опускает правое зеркало при выборе задней передачи, чтобы лучше видеть бордюр.",coding,,,low,https://bimmercode.app/vehicles/f56/
+mirror_tilt_in_reverse_amount,comfort,Величина наклона зеркала при движении задним ходом,Настраивает величину наклона правого зеркала при выборе задней передачи.,coding,,,low,https://bimmercode.app/vehicles/f56/
+mirror_fold_on_comfort_close,comfort,Складывание зеркал при комфортном закрытии,Управляет складыванием зеркал при удержании кнопки комфортного закрытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+mirror_unfold_on_comfort_open,comfort,Раскрытие зеркал при комфортном открытии,Управляет раскрытием зеркал при удержании кнопки комфортного открытия.,coding,,,low,https://bimmercode.app/vehicles/f56/
+seat_climate_memory,climate,Память подогрева водительского сиденья,"Позволяет настроить, как долго сохраняется выбранный режим подогрева водительского сиденья.",coding,,,medium,https://bimmercode.app/vehicles/f56/
+sport_displays_idrive,instruments,Спортивные приборы в iDrive,Добавляет отображение спортивных показателей в меню iDrive.,coding,,,medium,https://bimmercode.app/vehicles/f56/
+sport_displays_color,instruments,Цвет спортивных приборов в iDrive,Выбирает оранжевое или красное оформление действующих спортивных приборов.,coding,,,low,https://bimmercode.app/vehicles/f56/
+steering_wheel_heating_memory,climate,Память подогрева рулевого колеса,Сохраняет состояние подогрева руля и восстанавливает его при следующем запуске.,coding,,,low,https://bimmercode.app/vehicles/f56/
+tailgate_open_delay,comfort,Задержка открытия багажника с брелока,"Настраивает длительность удержания кнопки перед открытием багажника, чтобы уменьшить случайные срабатывания.",coding,,,low,https://bimmercode.app/vehicles/f56/
+tailgate_open_after_unlock,comfort,Открытие багажника только после отпирания,"Требует предварительно отпереть машину, чтобы открыть багажник с брелока.",coding,,,low,https://bimmercode.app/vehicles/f56/
+video_usb_playback,multimedia,Просмотр видео с USB на стоянке,Включает воспроизведение видео с USB-носителя при неподвижном автомобиле.,coding,,,low,https://bimmercode.app/vehicles/f56/
+video_playback_extra_codecs,multimedia,Дополнительные форматы видео,Расширяет список форматов воспроизведения видео мультимедиа на стоянке.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_activation,lighting,Положение переключателя для приветственного света,"Управляет положением переключателя света, в котором доступно приветственное освещение.",coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_darkness_only,lighting,Приветственный свет только в темноте,Позволяет включать приветственное освещение только при недостаточной освещённости.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_brightness,lighting,Яркость приветственного света,Настраивает яркость подсветки приветственного сценария.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_design_lights,lighting,Декоративные огни в приветственном свете,Настраивает участие штатных декоративных огней в приветственном сценарии.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_license_plate,lighting,Подсветка номера в приветственном свете,Настраивает участие штатной подсветки номерного знака в приветственном сценарии.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_front,lighting,Передние габариты в приветственном свете,Настраивает участие передних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_rear_outer,lighting,Наружные задние габариты в приветственном свете,Настраивает участие наружных задних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+welcome_lights_parking_rear_inner,lighting,Внутренние задние габариты в приветственном свете,Настраивает участие внутренних задних габаритов в сценарии приветственного освещения.,coding,,,low,https://bimmercode.app/vehicles/f56/
+wiper_cycle_complete_on_shutdown,comfort,Завершение цикла дворников при выключении машины,Настраивает завершение начатого цикла стеклоочистителей после выключения машины.,coding,,,low,https://bimmercode.app/vehicles/f56/
+front_wiper_wash_cycles,comfort,Взмахи дворников после омывания переднего стекла,Настраивает число взмахов после подачи омывающей жидкости на лобовое стекло.,coding,,,low,https://bimmercode.app/vehicles/f56/
+rear_wiper_wash_cycles,comfort,Взмахи дворника после омывания заднего стекла,Настраивает число взмахов после подачи омывающей жидкости на заднее стекло.,coding,,,low,https://bimmercode.app/vehicles/f56/
