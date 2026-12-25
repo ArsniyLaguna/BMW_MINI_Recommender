@@ -1,0 +1,400 @@
+{
+  "prepare_rules": [
+    {
+      "id": "mini_catalog_2021",
+      "car": "base_2021",
+      "rules": [
+        "demo_01",
+        "demo_02"
+      ],
+      "models": "mini_catalog",
+      "expected_rules": {
+        "demo_01": [
+          2021,
+          2021
+        ],
+        "demo_02": [
+          2021,
+          2021
+        ]
+      }
+    },
+    {
+      "id": "mini_catalog_2022",
+      "car": "base_2022",
+      "rules": [
+        "demo_01"
+      ],
+      "models": "mini_catalog",
+      "expected_rules": null,
+      "expected_outside": {
+        "status": "unknown",
+        "reason": "Автомобиль вне охвата каталога"
+      }
+    },
+    {
+      "id": "missing_model_key",
+      "car": "unknown_body",
+      "rules": [
+        "demo_01"
+      ],
+      "models": "mini_catalog",
+      "expected_rules": null,
+      "expected_outside": {
+        "status": "unknown",
+        "reason": "Автомобиль вне охвата каталога"
+      }
+    },
+    {
+      "id": "in_coverage_without_rules",
+      "car": "base_2021",
+      "rules": [],
+      "models": "mini_catalog",
+      "expected_rules": {}
+    },
+    {
+      "id": "extended_catalog_2021",
+      "car": "base_2021",
+      "rules": [
+        "demo_through_2021",
+        "demo_from_2022",
+        "demo_through_2023",
+        "demo_other_body"
+      ],
+      "models": "extended_demo",
+      "expected_rules": {
+        "demo_through_2021": [
+          2021,
+          2021
+        ],
+        "demo_through_2023": [
+          2021,
+          2022
+        ]
+      }
+    },
+    {
+      "id": "extended_catalog_2022",
+      "car": "base_2022",
+      "rules": [
+        "demo_through_2021",
+        "demo_from_2022",
+        "demo_through_2023",
+        "demo_other_body"
+      ],
+      "models": "extended_demo",
+      "expected_rules": {
+        "demo_from_2022": [
+          2022,
+          2022
+        ],
+        "demo_through_2023": [
+          2021,
+          2022
+        ]
+      }
+    }
+  ],
+  "evaluate_compatibility": [
+    {
+      "id": "light_ok",
+      "car": "base_2021",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_01",
+        "demo_02"
+      ],
+      "expected": {
+        "status": "compatible",
+        "conflict": false
+      }
+    },
+    {
+      "id": "amp_key_missing",
+      "car": "base_2021",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_01",
+        "demo_02"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "amp_null",
+      "car": "amp_null",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_02"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "amp_false",
+      "car": "amp_absent",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_02"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "amp_true",
+      "car": "amp_present",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_02"
+      ],
+      "expected": {
+        "status": "compatible",
+        "conflict": false
+      }
+    },
+    {
+      "id": "no_rule",
+      "car": "base_2021",
+      "feature_key": "demo_light",
+      "rules": [],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "verified_prohibition",
+      "car": "amp_present",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_prohibition"
+      ],
+      "expected": {
+        "status": "incompatible",
+        "conflict": false
+      }
+    },
+    {
+      "id": "prohibition_wins",
+      "car": "amp_present",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_01",
+        "demo_prohibition"
+      ],
+      "expected": {
+        "status": "incompatible",
+        "conflict": true
+      }
+    },
+    {
+      "id": "possible_prohibition",
+      "car": "base_2021",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_01",
+        "demo_prohibition"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "excluded_prohibition",
+      "car": "amp_absent",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_01",
+        "demo_prohibition"
+      ],
+      "expected": {
+        "status": "compatible",
+        "conflict": false
+      }
+    },
+    {
+      "id": "unverified_only",
+      "car": "base_2021",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_unverified"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "declared_conflict",
+      "car": "base_2021",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_01",
+        "demo_source_conflict"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": true
+      }
+    },
+    {
+      "id": "all_conditions_met",
+      "car": "conditions_met",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "compatible",
+        "conflict": false
+      }
+    },
+    {
+      "id": "region_mismatch",
+      "car": "region_mismatch",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "head_unit_mismatch",
+      "car": "head_unit_mismatch",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "sa_unknown",
+      "car": "sa_unknown",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "sa_known_empty",
+      "car": "sa_known_empty",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "sa_missing_one",
+      "car": "sa_partial",
+      "feature_key": "demo_light",
+      "rules": [
+        "demo_configured"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "retrofit",
+      "car": "head_unit_known",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_install_amp"
+      ],
+      "expected": {
+        "status": "retrofit_required",
+        "conflict": false,
+        "conditions": "Установить усилитель."
+      }
+    },
+    {
+      "id": "retrofit_same_note",
+      "car": "head_unit_known",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_install_amp",
+        "demo_install_same"
+      ],
+      "expected": {
+        "status": "retrofit_required",
+        "conflict": false,
+        "conditions": "Установить усилитель."
+      }
+    },
+    {
+      "id": "retrofit_missing_note",
+      "car": "head_unit_known",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_install_amp",
+        "demo_install_missing"
+      ],
+      "expected": {
+        "status": "retrofit_required",
+        "conflict": false,
+        "conditions": "Состав дооснащения нужно уточнить"
+      }
+    },
+    {
+      "id": "retrofit_different_notes",
+      "car": "head_unit_known",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_install_amp",
+        "demo_install_other"
+      ],
+      "expected": {
+        "status": "retrofit_required",
+        "conflict": false,
+        "conditions": "Состав дооснащения нужно уточнить"
+      }
+    },
+    {
+      "id": "retrofit_unknown_head_unit",
+      "car": "base_2021",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_install_amp"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": false
+      }
+    },
+    {
+      "id": "conflicting_permissions",
+      "car": "conditions_with_amp",
+      "feature_key": "demo_audio",
+      "rules": [
+        "demo_02",
+        "demo_install_amp"
+      ],
+      "expected": {
+        "status": "unknown",
+        "conflict": true
+      }
+    }
+  ]
+}
