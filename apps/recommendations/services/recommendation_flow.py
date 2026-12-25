@@ -13,6 +13,16 @@ class RecommendationCalculation(NamedTuple):
     ranking: RankingResult
 
 
+def current_release_features(features, rules, release):
+    rules_by_feature = defaultdict(list)
+    for rule in rules:
+        rules_by_feature[rule["feature_key"]].append(rule)
+    return [
+        feature for feature in features
+        if release.matches_feature(feature, rules_by_feature[feature["feature_key"]])
+    ]
+
+
 def calculate_recommendations(
     *,
     user_id,
@@ -48,13 +58,7 @@ def calculate_recommendations(
         installed_feature_keys = installed_feature_keys | car_history.installed_feature_keys
         history = car_history.scores
 
-    rules_by_feature = defaultdict(list)
-    for rule in rules:
-        rules_by_feature[rule["feature_key"]].append(rule)
-    current_features = [
-        feature for feature in features
-        if release.matches_feature(feature, rules_by_feature[feature["feature_key"]])
-    ]
+    current_features = current_release_features(features, rules, release)
     selection = select_candidates(
         car, current_features, list(release.rules_by_key.values()), release.models_by_key,
         installed_feature_keys=installed_feature_keys, retrofit_allowed=retrofit_allowed,
