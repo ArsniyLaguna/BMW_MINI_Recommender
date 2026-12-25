@@ -1,0 +1,726 @@
+{
+  "result_keys": [
+    "status",
+    "provider",
+    "brand",
+    "model",
+    "model_year",
+    "chassis",
+    "engine_model",
+    "fuel_type",
+    "displacement_l",
+    "region",
+    "sa_codes",
+    "equipment",
+    "message"
+  ],
+  "http_by_status": {
+    "ok": 200,
+    "partial": 200,
+    "invalid": 400,
+    "unsupported": 422,
+    "unavailable": 503
+  },
+  "decode_cases": [
+    {
+      "id": "bmw_ok_unknown_equipment",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "bmw_ok",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "ok",
+        "provider": "nhtsa_vpic",
+        "brand": "BMW",
+        "model": "Mock Sedan",
+        "model_year": 2022,
+        "engine_model": "MOCK-BMW",
+        "fuel_type": "Gasoline",
+        "displacement_l": 2.1,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "trim_uppercase_without_us_check_digit",
+      "input": {
+        "vin": "  000testv0n0000001\t",
+        "model_year": null
+      },
+      "mock": "bmw_ok",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "ok",
+        "provider": "nhtsa_vpic",
+        "brand": "BMW",
+        "model": "Mock Sedan",
+        "model_year": 2022,
+        "engine_model": "MOCK-BMW",
+        "fuel_type": "Gasoline",
+        "displacement_l": 2.1,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "bmw_with_model_year",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": 2023
+      },
+      "mock": "bmw_ok_with_year",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json",
+          "modelyear": "2023"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "ok",
+        "provider": "nhtsa_vpic",
+        "brand": "BMW",
+        "model": "Mock Sedan",
+        "model_year": 2023,
+        "engine_model": "MOCK-BMW",
+        "fuel_type": "Gasoline",
+        "displacement_l": 2.1,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "mini_with_model_year",
+      "input": {
+        "vin": "000TESTV0N0000002",
+        "model_year": 2024
+      },
+      "mock": "mini_ok",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000002",
+        "query": {
+          "format": "json",
+          "modelyear": "2024"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "ok",
+        "provider": "nhtsa_vpic",
+        "brand": "MINI",
+        "model": "Mock Hatch",
+        "model_year": 2024,
+        "engine_model": "MOCK-MINI",
+        "fuel_type": "Gasoline",
+        "displacement_l": 1.6,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "partial_missing_model_year_and_engine",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "missing_model_year",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "partial",
+        "provider": "nhtsa_vpic",
+        "brand": "BMW",
+        "model": "Mock Sedan",
+        "model_year": null,
+        "engine_model": null,
+        "fuel_type": "Gasoline",
+        "displacement_l": null,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "partial_provider_warning_with_usable_data",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "provider_warning",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "partial",
+        "provider": "nhtsa_vpic",
+        "brand": "BMW",
+        "model": "Mock Sedan",
+        "model_year": 2022,
+        "engine_model": "MOCK-BMW",
+        "fuel_type": "Gasoline",
+        "displacement_l": 2.1,
+        "chassis": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "unsupported_other_brand",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "other_brand",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unsupported"
+      }
+    },
+    {
+      "id": "invalid_empty_after_trim",
+      "input": {
+        "vin": "  \t",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_short",
+      "input": {
+        "vin": "000TESTV0N000000",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_long",
+      "input": {
+        "vin": "000TESTV0N00000012",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_i",
+      "input": {
+        "vin": "000TESTV0N000000I",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_o",
+      "input": {
+        "vin": "000TESTV0N000000O",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_q",
+      "input": {
+        "vin": "000TESTV0N000000Q",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_non_ascii",
+      "input": {
+        "vin": "000ТESTV0N0000001",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_internal_space",
+      "input": {
+        "vin": "000TEST 0N0000001",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_punctuation",
+      "input": {
+        "vin": "000TESTV0N000000-",
+        "model_year": null
+      },
+      "mock": null,
+      "expected_request": null,
+      "expected_result": {
+        "status": "invalid",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "timeout",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "timeout",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "connection_error",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "connection_error",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "http_503_with_otherwise_valid_body",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "http_503_with_otherwise_valid_body",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "http_429",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "http_429",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "invalid_json",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "invalid_json",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "missing_results",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "missing_results",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "empty_results",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "empty_results",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "first_result_not_object",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "first_result_not_object",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    },
+    {
+      "id": "provider_error_without_data",
+      "input": {
+        "vin": "000TESTV0N0000001",
+        "model_year": null
+      },
+      "mock": "provider_error_without_data",
+      "expected_request": {
+        "method": "GET",
+        "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/000TESTV0N0000001",
+        "query": {
+          "format": "json"
+        },
+        "timeout_seconds": 6
+      },
+      "expected_result": {
+        "status": "unavailable",
+        "brand": null,
+        "model": null,
+        "model_year": null,
+        "chassis": null,
+        "engine_model": null,
+        "fuel_type": null,
+        "displacement_l": null,
+        "region": null,
+        "sa_codes": null,
+        "equipment": null
+      }
+    }
+  ],
+  "cache_cases": [
+    {
+      "id": "cache_normalized_vin_and_year",
+      "steps": [
+        {
+          "decode_case": "bmw_ok_unknown_equipment",
+          "expected_mock_calls": 1
+        },
+        {
+          "decode_case": "trim_uppercase_without_us_check_digit",
+          "expected_mock_calls": 0
+        },
+        {
+          "decode_case": "bmw_with_model_year",
+          "expected_mock_calls": 1
+        },
+        {
+          "decode_case": "bmw_with_model_year",
+          "expected_mock_calls": 0
+        },
+        {
+          "decode_case": "bmw_ok_unknown_equipment",
+          "expected_mock_calls": 0
+        }
+      ]
+    },
+    {
+      "id": "timeout_does_not_cache_failure",
+      "steps": [
+        {
+          "decode_case": "timeout",
+          "expected_mock_calls": 1
+        },
+        {
+          "decode_case": "bmw_ok_unknown_equipment",
+          "expected_mock_calls": 1
+        }
+      ]
+    }
+  ]
+}
