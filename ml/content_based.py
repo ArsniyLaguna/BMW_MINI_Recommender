@@ -26,10 +26,13 @@ def score_content(request: dict) -> dict[str, float | None]:
 
     preferences = request["preferences"]
     profile = [preferences[category] for category in CATEGORY_ORDER]
-    if not any(profile):
+    max_interest = max(profile)
+    if max_interest == 0:
         return {candidate["feature_key"]: None for candidate in candidates}
 
-    similarities = cosine_similarity([profile], _CATEGORY_VECTORS)[0]
+    # Cosine is scale invariant. Rescale to avoid the near-zero norm guard in sklearn.
+    scaled_profile = [interest / max_interest for interest in profile]
+    similarities = cosine_similarity([scaled_profile], _CATEGORY_VECTORS)[0]
     scores = {
         category: float(similarity)
         for category, similarity in zip(CATEGORY_ORDER, similarities)

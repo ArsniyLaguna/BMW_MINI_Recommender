@@ -98,6 +98,18 @@ class ContentTests(unittest.TestCase):
         request["preferences"] = dict(reversed(list(request["preferences"].items())))
         self.assertEqual(score_content(request), scores)
 
+    def test_cosine_is_invariant_to_scaling_nonzero_preferences(self):
+        request = make_request()
+        scores = score_content(request)
+
+        request["preferences"] = {
+            category: interest * 1e-16
+            for category, interest in request["preferences"].items()
+        }
+        scaled_scores = score_content(request)
+        for feature_key, score in scores.items():
+            self.assertAlmostEqual(scaled_scores[feature_key], score)
+
     def test_zero_category_interest_preserves_available_zero(self):
         request = make_request()
         request["preferences"]["lighting"] = 0.5
