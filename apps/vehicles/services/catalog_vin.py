@@ -28,6 +28,8 @@ def _mini_bodies(model, body_class, doors):
     by_number = {"2": 2, "3": 2, "4": 4, "5": 4}.get(doors)
     if by_number is not None:
         by_label.add(by_number)
+    if not by_label and not doors:
+        return _MINI_BODIES["hatch", 2] | _MINI_BODIES["hatch", 4]
     if len(by_label) != 1:
         return set()
     return _MINI_BODIES["hatch", by_label.pop()]
@@ -56,15 +58,16 @@ def decode_catalog_vin(vin, models_by_key, model_year=None):
 
 def match_decoded_vehicle(data, models_by_key):
     result = dict(data, car_key=None)
-    if data["status"] != "ok":
+    if data["status"] not in ("ok", "partial") or not data["brand"]:
         return result
 
-    model = data["model"].lower().removeprefix(data["brand"].lower() + " ")
+    model = (data["model"] or "").lower().removeprefix(data["brand"].lower() + " ")
     body_class = (data.get("body_class") or "").lower()
-    codes = set(re.findall(_CHASSIS, f"{model} {data.get('series') or ''}".upper()))
+    codes = set(re.findall(_CHASSIS, f"{model} {data.get('series') or ''} {data.get('type_chassis') or ''}".upper()))
+    year = data["model_year"]
     models = [
         row for row in models_by_key.values()
-        if row["brand"] == data["brand"] and row["year_from"] <= data["model_year"] <= row["year_to"]
+        if row["brand"] == data["brand"] and (not year or row["year_from"] <= year <= row["year_to"])
     ]
     if codes:
         matches = [row for row in models if codes == {row["chassis"]}]
@@ -74,6 +77,11 @@ def match_decoded_vehicle(data, models_by_key):
     else:
         matches = [row for row in models if _bmw_model_matches(model, body_class, row["name"])]
 
+    # Suggestions need manual confirmation whenever vPIC reported a warning.
+    if data["status"] == "partial" or len(matches) > 1:
+        result["suggestions"] = sorted(row["chassis"] for row in matches)
+        if data["status"] == "partial":
+            return result
     if len(matches) == 1:
         row = matches[0]
         return dict(result, car_key=row["car_key"], chassis=row["chassis"],

@@ -119,3 +119,46 @@ def test_real_v1(client, catalog, data, algorithm):
     assert [c["score"] for c in cards] == sorted((c["score"] for c in cards), reverse=True)
     assert response.content.count(b'class="recommendation"') == len(cards)
     assert not {c["feature_key"] for c in cards}.intersection(c["feature_key"] for c in result["unknown"])
+
+
+@pytest.mark.parametrize("reply,values", [
+    ({"Make": "BMW", "Model": "330i", "BodyClass": "Sedan/Saloon", "ErrorCode": "1",
+      "ModelYear": "2021", "FuelTypePrimary": "Gasoline", "DisplacementL": "2.0"},
+     ["BMW", "330i", "Седан", "2021", "G20", "Бензин", "2 л"]),
+    ({"Make": "BMW", "Model": "330i", "BodyClass": "Sedan/Saloon"},
+     ["BMW", "330i", "не определён", "F30, G20"]),
+    ({"Make": "MINI", "Model": "Hardtop", "Doors": "3", "Series": "Cooper"},
+     ["MINI", "Hardtop", "Cooper", "F56, F66"]),
+    ({"Make": "MINI", "Model": "Hardtop", "ModelYear": "2021", "ErrorCode": "7"},
+     ["MINI", "Hardtop", "2021", "F55, F56"]),
+    ({"BodyClass": "Coupe", "PlantCity": "MUNICH"}, ["Купе", "MUNICH"]),
+])
+def test_partial_vin_details(client, catalog, reply, values, monkeypatch):
+    from collections import OrderedDict, deque
+    monkeypatch.setattr(vin, "_cache", OrderedDict())
+    monkeypatch.setattr(vin, "_request_times", deque())
+    with patch.object(vin, "_request_values", return_value=reply):
+        response = client.post("/", {"action": "vin", "vin": VIN})
+    html = response.content.decode()
+    for value in values:
+        assert f"<dd>{value}</dd>" in html
+    assert not response.context["form"]["car_key"].value()
+    assert response.context["form"]["year"].value() == (int(reply["ModelYear"]) if "ModelYear" in reply else None)
+    assert VIN not in html
+
+
+
+def test_vin_catalog_fills_missing_mini_data(client, catalog, monkeypatch):
+    from collections import OrderedDict, deque
+
+    monkeypatch.setattr(vin, "_cache", OrderedDict())
+    monkeypatch.setattr(vin, "_request_times", deque())
+    mini_vin = "WMW41DH0000000000"
+    with patch.object(vin, "_request_values", return_value={"Make": "MINI", "ModelYear": "2024", "ErrorCode": "14"}):
+        response = client.post("/", {"action": "vin", "vin": mini_vin})
+    html = response.content.decode()
+    for value in ("MINI", "Cooper", "F56", "B36C", "2024"):
+        assert f"<dd>{value}</dd>" in html
+    assert mini_vin not in html
+    assert 'type="file"' not in html
+    assert "Точная дата сборки и заводские опции" in html

@@ -17,6 +17,42 @@ from .services.service import get_recommendations
 from .services.sqlite_catalog import open_catalog
 
 
+def vin_details(data):
+    body = data.get("body_class")
+    fuel = data.get("fuel_type")
+    litres = data.get("displacement_l")
+    if data.get("type_chassis"):
+        chassis = ("Код кузова по коду типа", data["type_chassis"])
+    elif data.get("suggestions"):
+        chassis = ("Возможные коды кузова", ", ".join(data["suggestions"]))
+    else:
+        chassis = ("Код кузова по каталогу", data.get("chassis") or "не определён")
+
+    fields = [
+        ("Марка", data.get("brand")),
+        ("Модель", data.get("model")),
+        ("Модельный год", str(data.get("model_year") or "не определён")),
+        chassis,
+        ("Тип кузова", {"Hatchback": "Хэтчбек", "Sedan/Saloon": "Седан", "Sedan": "Седан", "Coupe": "Купе",
+                        "Hatchback/Liftback/Notchback": "Хэтчбек / лифтбек / нотчбек",
+                        "Convertible/Cabriolet": "Кабриолет", "Wagon": "Универсал"}.get(body, body)),
+        ("Серия", data.get("series")),
+        ("Код типа", data.get("type_code")),
+        ("Модификация", data.get("trim")),
+        ("Двери по vPIC", data.get("doors")),
+        ("Двигатель", data.get("engine_model")),
+        ("Объём двигателя", f"{litres:.2f}".rstrip("0").rstrip(".").replace(".", ",") + " л" if litres else None),
+        ("Цилиндры", data.get("cylinders")),
+        ("Топливо", {"Gasoline": "Бензин", "Diesel": "Дизель",
+                     "Electric": "Электричество"}.get(fuel, fuel)),
+        ("Привод", {"Front-Wheel Drive": "Передний", "Rear-Wheel Drive": "Задний",
+                     "All-Wheel Drive": "Полный"}.get(data.get("drive"), data.get("drive"))),
+        ("Производитель", data.get("manufacturer")),
+        ("Место сборки", ", ".join(filter(None, (data.get("plant_city"), data.get("plant_country"))))),
+    ]
+    return [(title, value) for title, value in fields if value]
+
+
 def catalog():
     with open_catalog() as db:
         models = dict(sorted(db.models().items()))
@@ -60,6 +96,12 @@ def home(request):
     if action == "vin":
         decoded = decode_catalog_vin(request.POST.get("vin", ""), models)
         ctx["vin_message"] = decoded["message"]
+        if decoded["status"] in ("ok", "partial"):
+            ctx["vin_details"] = vin_details(decoded)
+            sources = ["NHTSA vPIC"] if decoded["provider"] == "nhtsa_vpic" else []
+            if decoded.get("type_lookup"):
+                sources.append("справочник BMW/MINI")
+            ctx["provider"] = " + ".join(sources)
         if decoded.get("model_year"):
             initial["year"] = decoded["model_year"]
         if decoded.get("car_key"):

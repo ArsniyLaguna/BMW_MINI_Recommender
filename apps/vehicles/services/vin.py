@@ -1,14 +1,16 @@
-"""VIN decoding through the NHTSA vPIC flat JSON endpoint."""
+"""VIN lookup through NHTSA vPIC and an open BMW/MINI type-code catalogue."""
 
 from collections import OrderedDict, deque
 from hashlib import sha256
 from http.client import HTTPException, HTTPSConnection
 import json
+from pathlib import Path
 from math import isfinite
 import re
 from threading import Lock
 from time import monotonic
 from urllib.parse import urlencode
+
 
 
 _HOST = "vpic.nhtsa.dot.gov"
@@ -22,7 +24,7 @@ _PROVIDER = "nhtsa_vpic"
 _VIN_FORMAT = re.compile(r"[A-HJ-NPR-Z0-9]{17}")
 _MESSAGES = {
     "ok": "Подтвердите полученные данные и уточните кузов и оборудование.",
-    "partial": "Получены неполные данные. Уточните их вручную.",
+    "partial": "Получены неполные данные. Проверьте их и заполните пропуски ниже.",
     "invalid": "Введите 17 латинских букв и цифр без I, O и Q.",
     "unsupported": "Поддерживаются только автомобили BMW и MINI.",
     "unavailable": "Расшифровка временно недоступна. Введите данные вручную.",
@@ -82,10 +84,18 @@ def _request_values(vin, model_year):
         query["modelyear"] = model_year
     path = f"{_ENDPOINT}{vin}?{urlencode(query)}"
 
+    answer = _get_json(_HOST, path, {})
+    rows = answer.get("Results") if isinstance(answer, dict) else None
+    if isinstance(rows, list) and rows and isinstance(rows[0], dict):
+        return rows[0]
+    return None
+
+
+def _get_json(host, path, headers):
     # The origin never changes, including in the case of a redirect response.
-    connection = HTTPSConnection(_HOST, timeout=_TIMEOUT)
+    connection = HTTPSConnection(host, timeout=_TIMEOUT)
     try:
-        connection.request("GET", path, headers={"Accept": "application/json"})
+        connection.request("GET", path, headers={"Accept": "application/json", **headers})
         response = connection.getresponse()
         if response.status != 200:
             return None
@@ -98,10 +108,7 @@ def _request_values(vin, model_year):
     finally:
         connection.close()
 
-    rows = answer.get("Results") if isinstance(answer, dict) else None
-    if isinstance(rows, list) and rows and isinstance(rows[0], dict):
-        return rows[0]
-    return None
+    return answer
 
 
 def _normalize_response(row, include_body=False):
@@ -117,14 +124,25 @@ def _normalize_response(row, include_body=False):
     engine = _text(row.get("EngineModel"))
     fuel = _text(row.get("FuelTypePrimary"))
     displacement = _displacement(row.get("DisplacementL"))
-    if not any((brand, model, year, engine, fuel, displacement)):
+    details = {}
+    if include_body:
+        details = {
+            field: _text(row.get(source))
+            for field, source in (
+                ("series", "Series"), ("body_class", "BodyClass"), ("doors", "Doors"),
+                ("trim", "Trim"), ("drive", "DriveType"), ("cylinders", "EngineCylinders"),
+                ("plant_city", "PlantCity"), ("plant_country", "PlantCountry"),
+                ("manufacturer", "Manufacturer"),
+            )
+        }
+    if not any((brand, model, year, engine, fuel, displacement, *details.values())):
         return _result("unavailable")
 
     code = str(row.get("ErrorCode", "")).strip()
     error_text = _text(row.get("ErrorText"))
     clean = code == "0" and (error_text is None or re.match(r"^0(?:\s|$|-)", error_text))
     status = "ok" if clean and brand and model and year else "partial"
-    result = _result(
+    return _result(
         status,
         brand=brand,
         model=model,
@@ -132,13 +150,29 @@ def _normalize_response(row, include_body=False):
         engine_model=engine,
         fuel_type=fuel,
         displacement_l=displacement,
+        **details,
     )
-    if include_body:
-        result.update(
-            series=_text(row.get("Series")),
-            body_class=_text(row.get("BodyClass")),
-            doors=_text(row.get("Doors")),
-        )
+
+
+_TYPE_CODES = json.loads(Path(__file__).with_name("type_codes.json").read_text(encoding="utf-8"))
+_TYPE_PREFIXES = {"WBA": "BMW", "WBS": "BMW", "WBY": "BMW", "WMW": "MINI"}
+
+
+def _add_type_data(vin, data):
+    if data["status"] == "unsupported":
+        return data
+    brand = _TYPE_PREFIXES.get(vin[:3])
+    code = vin[3:7]
+    entry = _TYPE_CODES.get(code)
+    if not entry or brand != entry["brand"] or data["brand"] not in (None, brand):
+        return data
+
+    result = dict(data, type_code=code, type_chassis=entry["chassis"], type_lookup=True)
+    for field in ("brand", "model", "body_class", "engine_model", "drive"):
+        if not result.get(field) and entry.get(field):
+            result[field] = entry[field]
+    if data["status"] == "unavailable":
+        result.update(status="partial", message=_MESSAGES["partial"], provider="type_catalog")
     return result
 
 
@@ -169,6 +203,8 @@ def decode_vin(vin: str, model_year: int | None = None, *, include_body=False) -
         _request_times.append(now)
 
     result = _normalize_response(_request_values(normalized, model_year), include_body)
+    if include_body:
+        result = _add_type_data(normalized, result)
     if result["status"] in ("ok", "partial"):
         with _lock:
             _cache[key] = (monotonic() + _CACHE_SECONDS, result.copy())

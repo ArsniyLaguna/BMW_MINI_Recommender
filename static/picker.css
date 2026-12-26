@@ -69,3 +69,7 @@ nav,main{padding:0 14px}nav{height:58px}.brand{font-size:16px;gap:5px}nav a{font
 .choices{grid-template-columns:1fr}.methods{margin-top:12px}.actions{flex-direction:column-reverse;align-items:stretch;text-align:center;gap:20px}
 input,select{font-size:16px}article.recommendation{align-items:flex-start}article small{display:block;text-align:right}article h3{overflow-wrap:anywhere}
 }
+
+.vin-details{display:grid;grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);gap:5px 12px;margin:10px 0;padding:10px 0;border-block:1px solid #d0e0f6;overflow-wrap:anywhere;font-size:14px}
+.vin-details dt{color:var(--muted)}
+.vin-details dd{margin:0;font-weight:600}

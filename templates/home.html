@@ -32,8 +32,19 @@
         <button class="light" name="action" value="vin">Распознать</button></div>
         <p class="hint">VIN отправляется в NHTSA vPIC для расшифровки.</p>
       </form>
-      {% if vin_message %}<div class="notice" role="status">{% if match %}<strong>{{ match }} · {{ form.year.value }}</strong><br>{% endif %}{{ vin_message }}</div>{% endif %}
-      <div class="separator">{% if match %}Подтвердите данные ниже{% else %}или выберите вручную{% endif %}</div>
+      {% if vin_message %}
+      <div class="notice" role="status">
+        {% if vin_details %}
+        <strong>Данные по VIN · {{ provider }}</strong>
+        <dl class="vin-details">
+          {% for title, value in vin_details %}<dt>{{ title }}</dt><dd>{{ value }}</dd>{% endfor %}
+        </dl>
+        {% endif %}
+        {% if vin_details %}<p class="hint">Точная дата сборки и заводские опции в доступных источниках отсутствуют.</p>{% endif %}
+        {{ vin_message }}
+      </div>
+      {% endif %}
+      <div class="separator">{% if match %}Подтвердите данные ниже{% elif vin_details %}Уточните данные автомобиля{% else %}или выберите вручную{% endif %}</div>
       <label for="id_car_key">{{ form.car_key.label }}</label>{{ form.car_key }}{{ form.car_key.errors }}
       <div class="pair">
         <div><label for="id_year">{{ form.year.label }}</label>{{ form.year }}{{ form.year.errors }}<div id="years" class="hint"></div></div>
